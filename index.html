@@ -34,7 +34,7 @@
   "geo": { "@type": "GeoCoordinates", "latitude": 43.5255618, "longitude": 1.3103352 },
   "areaServed": [
     "Frouzins", "Toulouse", "Muret", "Colomiers", "Tournefeuille", "Blagnac", "Haute-Garonne",
-    { "@type": "GeoCircle", "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 43.5255618, "longitude": 1.3103352 }, "geoRadius": "50000" }
+    { "@type": "GeoCircle", "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 43.5255618, "longitude": 1.3103352 }, "geoRadius": "55000" }
   ],
   "openingHoursSpecification": [{
     "@type": "OpeningHoursSpecification",
@@ -301,7 +301,7 @@
   .cmp-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
   .cmp-range:focus-visible~.cmp-line i{outline:3px solid #02214D}
 </style>
-<link rel="stylesheet" href="effects.css?v=7">
+<link rel="stylesheet" href="effects.css?v=8">
 </head>
 <body id="accueil">
 
@@ -631,8 +631,9 @@
     <div class="about3">
       <div>
         <h3>Zone d'intervention</h3>
-        <p>Nous intervenons à Frouzins et dans un rayon d'environ 50 km :</p>
+        <p>Nous intervenons à Frouzins et dans un rayon d'environ 50 km, et même un peu au-delà :</p>
         <ul class="zone-list"><li>Frouzins</li><li>Toulouse et sa métropole</li><li>Muret et le Muretain</li><li>Colomiers, Tournefeuille, Blagnac</li><li>Saint-Lys, Rieumes, Carbonne</li><li>Haute-Garonne (31)</li></ul>
+        <p><a href="a-propos.html#zone">Voir toutes les communes de notre secteur &rarr;</a></p>
         <p>Vous n'êtes pas sûr que votre commune soit dans notre secteur ? Appelez-nous.</p>
       </div>
       <div>
@@ -793,6 +794,6 @@
     r.addEventListener('input', set); set();
   });
 </script>
-<script src="effects.js?v=7" defer></script>
+<script src="effects.js?v=8" defer></script>
 </body>
 </html>

@@ -235,3 +235,9 @@ a.stat:hover b{color:var(--orange,#EE570A)}
   .brand-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;padding:0 20px}
   .brand-track li[aria-hidden="true"]{display:none}
 }
+/* Liste des communes par distance (page Qui sommes-nous) */
+.zone-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}
+.zone-groups > div{background:var(--soft,#F4F5F8);border:1px solid var(--pale,#DCE3EE);border-left:4px solid var(--orange,#EE570A);border-radius:12px;padding:16px 20px}
+.zone-groups h3{font-size:1rem;margin:0 0 8px;color:var(--navy,#02214D);text-transform:uppercase;letter-spacing:.6px}
+.zone-groups p{margin:0;font-size:.95rem;line-height:1.7}
+@media (max-width:700px){.zone-groups{grid-template-columns:1fr}}
