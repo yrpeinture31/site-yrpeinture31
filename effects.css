@@ -220,3 +220,18 @@ a.stat:hover b{color:var(--orange,#EE570A)}
 .qform .consent a,.qform-home .consent a{color:var(--orange,#EE570A);font-weight:700;white-space:nowrap}
 .qform .hp,.qform-home .hp{position:absolute;left:-9999px}
 .merci .merci-ok{width:74px;height:74px;margin:0 auto 18px;border-radius:50%;background:var(--orange,#EE570A);color:#fff;font-size:2.4rem;line-height:74px;font-weight:700}
+
+/* Bandeau des marques de peinture (accueil) */
+.brands{background:#fff;padding-bottom:56px}
+.brands p{margin-top:6px}
+.brand-band{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.brand-track{list-style:none;margin:0;padding:0;display:flex;gap:22px;width:max-content;animation:brandScroll 28s linear infinite}
+.brand-band:hover .brand-track{animation-play-state:paused}
+.brand-track li{flex:none;font-family:Montserrat,system-ui,sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--navy,#02214D);background:var(--soft,#F4F5F8);border:1px solid var(--pale,#DCE3EE);border-bottom:3px solid var(--orange,#EE570A);border-radius:12px;padding:18px 30px;white-space:nowrap}
+@keyframes brandScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:600px){.brand-track li{font-size:.95rem;padding:14px 20px}.brand-track{gap:14px}}
+@media (prefers-reduced-motion:reduce){
+  .brand-band{-webkit-mask-image:none;mask-image:none}
+  .brand-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;padding:0 20px}
+  .brand-track li[aria-hidden="true"]{display:none}
+}
