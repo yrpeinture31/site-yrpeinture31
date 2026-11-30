@@ -214,7 +214,7 @@
       <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
       <div class="row">
         <div class="field"><label for="q-nom">Nom et prénom *</label><input id="q-nom" name="Nom" required autocomplete="name"></div>
-        <div class="field"><label for="q-tel">Téléphone *</label><input id="q-tel" name="Téléphone" type="tel" required autocomplete="tel" inputmode="tel"></div>
+        <div class="field"><label for="q-tel">Téléphone *</label><input id="q-tel" name="Téléphone" type="tel" required autocomplete="tel" inputmode="tel" pattern="(?:(?:\+|00)33\s*|0)[1-9](?:[\s.\-]*\d{2}){4}|(?:\+|00)[1-9][\d\s.\-]{7,16}" title="Exemple : 06 12 34 56 78" oninvalid="this.setCustomValidity(this.validity.valueMissing ? 'Veuillez indiquer votre numéro de téléphone.' : 'Veuillez saisir un numéro de téléphone valide, par exemple 06 12 34 56 78.')" oninput="this.setCustomValidity('')"></div>
       </div>
       <div class="row">
         <div class="field"><label for="q-email">E-mail <small>(facultatif)</small></label><input id="q-email" name="email" type="email" autocomplete="email"></div>
