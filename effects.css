@@ -245,3 +245,9 @@ a.stat:hover b{color:var(--orange,#EE570A)}
 .ser-note{text-align:center;margin-top:24px;font-size:.95rem}
 @media (max-width:960px){.serenite{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.serenite{grid-template-columns:1fr}}
+
+/* Page Merci : étapes « Et maintenant ? » */
+.merci .merci-h3{margin:30px 0 14px;font-size:1.15rem;color:var(--navy,#02214D);text-transform:uppercase;letter-spacing:.6px}
+.merci-steps{list-style:none;margin:0 auto 22px;padding:0;max-width:560px;text-align:left;display:grid;gap:12px}
+.merci-steps li{display:flex;gap:14px;align-items:center;background:var(--soft,#F4F5F8);border:1px solid var(--pale,#DCE3EE);border-radius:12px;padding:14px 18px}
+.merci-steps li span{flex:none;width:34px;height:34px;border-radius:50%;background:var(--orange,#EE570A);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
