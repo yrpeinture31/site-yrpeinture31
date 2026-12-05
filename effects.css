@@ -274,3 +274,28 @@ h2{font-weight:600}
    Le bandeau des marques continue à défiler (choix de Yasen). */
 .ncard .no,.val .n{display:none}
 .num-list .num-item{grid-template-columns:1fr}
+
+/* ===== Retouches « unslop » (06/12/2026) =====
+   D'après la grille de l'outil unslop (Damir Sokolovsky, @heydamir, CC BY 4.0). */
+/* 1. Plus de petits textes en majuscules espacées */
+.menu a,footer h4,.blog-tag,.rev-from,.see span{text-transform:none;letter-spacing:0}
+@media (min-width:1181px){.menu>li>a{font-size:.9rem}}
+@media (min-width:1001px) and (max-width:1180px){.menu>li>a{font-size:.8rem}}
+@media (min-width:901px) and (max-width:1000px){.menu>li>a{font-size:.74rem}}
+footer h4{font-size:1rem}
+.see span,.rev-from,.blog-tag{font-size:.8rem}
+/* 2. Au survol : plus de cartes qui se soulèvent ni de photos qui grossissent, juste un changement de couleur */
+.ncard:hover,.blog-card:hover,.rev-src:hover,.see:hover,.wa:hover,.totop:hover,.btn:hover{transform:none}
+.svc-card:hover img,.gallery img:hover,.gal img:hover,.ba-grid img:hover,.figs img:hover,.photos img:hover{transform:none}
+.ncard:hover{box-shadow:0 8px 22px rgba(2,33,77,.06)}
+.blog-card:hover{box-shadow:0 10px 26px rgba(2,33,77,.08)}
+.blog-card:hover .more{text-decoration:underline}
+.rev-src:hover{box-shadow:0 10px 26px rgba(2,33,77,.08);border-color:var(--orange,#EE570A)}
+.see:hover{box-shadow:none;border-color:var(--orange,#EE570A)}
+/* 3. Encadré du grand bandeau photo : bleu marine plein, sans effet « verre » flou */
+.hero-card{background:var(--navy,#02214D);-webkit-backdrop-filter:none;backdrop-filter:none}
+/* 4. Gras moins épais sur les petits textes */
+.rev-name,.rev-from,.blog-tag,.blog-body .more,.qform .consent a,.qform-home .consent a{font-weight:600}
+/* 5. Barre du bas sur téléphone : « Demander un devis » tient sur une ligne */
+.mobile-bar .btn{font-size:.88rem;padding:13px 8px;text-align:center;line-height:1.2}
+@media (max-width:350px){.mobile-bar .btn{font-size:.8rem;padding:12px 6px}}
