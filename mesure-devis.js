@@ -1,4 +1,5 @@
-/* Mesure facultative des demandes de devis ChatGPT Ads. Aucun SDK tiers. */
+/* Mesure facultative des demandes de devis ChatGPT Ads.
+   Le pixel officiel OpenAI n'est chargé qu'après accord du visiteur et envoi du formulaire. */
 (function () {
   'use strict';
   var pixelId = 'SiYtmBe7mcHd38EjGi4guU';
@@ -17,17 +18,27 @@
       if (!pending || !(Date.now() >= pending.at && Date.now() - pending.at <= pendingMaxMs) ||
           !/^[a-zA-Z0-9._~+\/=\-]{1,2048}$/.test(pending.oppref) ||
           !/^yr-[0-9a-f-]{36}$/.test(pending.id)) return;
-      var endpoint = new URL('https://bzr.openai.com/v1/sdk/events');
-      endpoint.search = new URLSearchParams({
-        pid: pixelId, event: 'lead_created', event_id: pending.id,
-        oppref: pending.oppref, 'data[type]': 'customer_action'
-      }).toString();
-      var tag = new Image(1, 1);
-      tag.hidden = true;
-      tag.alt = '';
-      tag.referrerPolicy = 'origin';
-      tag.src = endpoint.href;
-      document.body.appendChild(tag);
+      // Pixel officiel OpenAI (developers.openai.com/ads/measurement-pixel), chargé
+      // seulement ici : visiteur venu d'une annonce, case cochée, formulaire envoyé.
+      // Le pixel lit la référence du clic (oppref) dans l'adresse de la page.
+      history.replaceState(null, '', page.pathname + '?oppref=' + encodeURIComponent(pending.oppref));
+      (function (w, d, s, u) {
+        if (w.oaiq) return;
+        var q = function () { q.q.push(arguments); };
+        q.q = [];
+        w.oaiq = q;
+        var js = d.createElement(s);
+        js.async = true;
+        js.src = u;
+        js.onload = js.onerror = function () {
+          // Retirer la référence de l'adresse une fois le pixel lancé.
+          setTimeout(function () { history.replaceState(null, '', page.pathname); }, 4000);
+        };
+        var f = d.getElementsByTagName(s)[0];
+        f.parentNode.insertBefore(js, f);
+      })(window, document, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
+      window.oaiq('init', { pixelId: pixelId });
+      window.oaiq('measure', 'lead_created', { type: 'customer_action' }, { event_id: pending.id });
     } catch (_) { /* La confirmation reste utilisable même sans stockage. */ }
     return;
   }
