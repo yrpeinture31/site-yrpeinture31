@@ -251,3 +251,20 @@ a.stat:hover b{color:var(--orange,#EE570A)}
 .merci-steps{list-style:none;margin:0 auto 22px;padding:0;max-width:560px;text-align:left;display:grid;gap:12px}
 .merci-steps li{display:flex;gap:14px;align-items:center;background:var(--soft,#F4F5F8);border:1px solid var(--pale,#DCE3EE);border-radius:12px;padding:14px 18px}
 .merci-steps li span{flex:none;width:34px;height:34px;border-radius:50%;background:var(--orange,#EE570A);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+/* ===== Style sobre (06/12/2026) =====
+   1. Rien n'apparaît en fondu : tout s'affiche tout de suite.
+   3. L'orange est gardé pour les boutons de devis ; les autres deviennent de simples liens.
+   4. Titres en écriture normale (plus de majuscules), sans petit trait orange. */
+.rv{opacity:1;transform:none;transition:none}
+.hero-card,.page-hero h1,.page-hero .crumbs{animation:none}
+
+h1,h2,.hero-card h1,.page-hero h1{text-transform:none;letter-spacing:0}
+h2{font-weight:600}
+.hero-card h1,.page-hero h1{font-weight:600}
+.svc-body h3,.ser-item h3,.gal-title,.merci .merci-h3{text-transform:none;letter-spacing:0}
+.bar{display:none}
+
+.btn.lien{background:none;color:var(--navy,#02214D);padding:4px 0;border-radius:0;box-shadow:none;font-size:.95rem;text-decoration:underline;text-decoration-color:var(--orange,#EE570A);text-decoration-thickness:2px;text-underline-offset:6px}
+.btn.lien:hover{background:none;transform:none;color:var(--orange-dark,#C94A07)}
+.svc-body .btn.lien{padding:4px 0;font-size:.9rem}

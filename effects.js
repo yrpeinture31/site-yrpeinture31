@@ -17,58 +17,8 @@
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
   });
 
-  /* 2. Apparition des blocs au défilement */
-  if ('IntersectionObserver' in window && !reduce) {
-    var sel = '.center, .split > *, .num-item, .pair, .svc-card, .stat, .gal, .ba-grid, .figs, .seealso, .cta .container, .art-card, .review, .car, .rv-item, .ncard, .blog-card, .about3 > div, .savoir li, .zone-list li';
-    var all = Array.prototype.slice.call(document.querySelectorAll(sel));
-    var set = all.filter(function (el) {
-      var p = el.parentElement;
-      while (p) { if (all.indexOf(p) !== -1) return false; p = p.parentElement; }
-      return true;
-    });
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
-    set.forEach(function (el, i) {
-      el.classList.add('rv');
-      var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
-      el.style.transitionDelay = (Math.min(sib, 5) * 90) + 'ms';
-      io.observe(el);
-    });
-  }
-
-  /* 3. Compteurs animés */
-  var counters = document.querySelectorAll('[data-count]');
-  function runCounter(el) {
-    var end = parseFloat(el.getAttribute('data-count'));
-    var dec = parseInt(el.getAttribute('data-dec') || '0', 10);
-    var sep = el.getAttribute('data-sep') || '';
-    if (reduce || !(end > 1)) return;
-    var dur = 1600, t0 = null;
-    function fmt(v) {
-      var s = v.toFixed(dec).replace('.', ',');
-      if (sep) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, sep);
-      return s;
-    }
-    function step(ts) {
-      if (t0 === null) t0 = ts;
-      var p = Math.min((ts - t0) / dur, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = fmt(end * eased);
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-  if (counters.length && 'IntersectionObserver' in window) {
-    var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { runCounter(e.target); cio.unobserve(e.target); }
-      });
-    }, { threshold: 0.5 });
-    counters.forEach(function (c) { cio.observe(c); });
-  }
+  /* 2 et 3 retirés le 06/12/2026 : plus d'apparition en fondu au défilement
+     ni de compteurs animés. Tout s'affiche tout de suite, avec les vrais chiffres. */
 
   /* 4. Visionneuse d'images */
   var lb = document.createElement('div');
