@@ -268,3 +268,9 @@ h2{font-weight:600}
 .btn.lien{background:none;color:var(--navy,#02214D);padding:4px 0;border-radius:0;box-shadow:none;font-size:.95rem;text-decoration:underline;text-decoration-color:var(--orange,#EE570A);text-decoration-thickness:2px;text-underline-offset:6px}
 .btn.lien:hover{background:none;transform:none;color:var(--orange-dark,#C94A07)}
 .svc-body .btn.lien{padding:4px 0;font-size:.9rem}
+
+/* ===== Suite du style sobre (06/12/2026) =====
+   Une seule liste numérotée (les étapes du chantier) ; les autres listes n'ont plus de numéros.
+   Le bandeau des marques continue à défiler (choix de Yasen). */
+.ncard .no,.val .n{display:none}
+.num-list .num-item{grid-template-columns:1fr}

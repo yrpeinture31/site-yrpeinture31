@@ -121,18 +121,7 @@
       };
       track.addEventListener('scroll', upd, { passive: true }); upd();
     }
-    if (car.getAttribute('data-auto')) {
-      var delay = parseInt(car.getAttribute('data-auto'), 10) || 4500, timer = null;
-      var stop = function () { if (timer) { clearInterval(timer); timer = null; } };
-      var start = function () { stop(); timer = setInterval(function () { if (!document.hidden) go(1); }, delay); };
-      car.addEventListener('mouseenter', stop);
-      car.addEventListener('mouseleave', start);
-      car.addEventListener('focusin', stop);
-      car.addEventListener('focusout', start);
-      car.addEventListener('touchstart', stop, { passive: true });
-      car.addEventListener('touchend', function () { setTimeout(start, 3000); }, { passive: true });
-      start();
-    }
+    /* Défilement automatique retiré le 06/12/2026 : le visiteur avance avec les flèches. */
   });
 
   /* 6. Filtres de la page des réalisations */
