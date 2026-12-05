@@ -21,7 +21,10 @@
       // Pixel officiel OpenAI (developers.openai.com/ads/measurement-pixel), chargé
       // seulement ici : visiteur venu d'une annonce, case cochée, formulaire envoyé.
       // Le pixel lit la référence du clic (oppref) dans l'adresse de la page.
-      history.replaceState(null, '', page.pathname + '?oppref=' + encodeURIComponent(pending.oppref));
+      // Les autres paramètres (ex. mode Test d'Ads Manager) sont gardés.
+      var avecRef = new URLSearchParams(page.search);
+      avecRef.set('oppref', pending.oppref);
+      history.replaceState(null, '', page.pathname + '?' + avecRef.toString());
       (function (w, d, s, u) {
         if (w.oaiq) return;
         var q = function () { q.q.push(arguments); };
@@ -32,7 +35,7 @@
         js.src = u;
         js.onload = js.onerror = function () {
           // Retirer la référence de l'adresse une fois le pixel lancé.
-          setTimeout(function () { history.replaceState(null, '', page.pathname); }, 4000);
+          setTimeout(function () { history.replaceState(null, '', page.pathname + page.search); }, 4000);
         };
         var f = d.getElementsByTagName(s)[0];
         f.parentNode.insertBefore(js, f);
