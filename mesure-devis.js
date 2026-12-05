@@ -53,6 +53,13 @@
     var submit = form.querySelector('button[type="submit"], input[type="submit"]');
     if (!next || next.value !== 'https://www.yrpeinture31.com/merci.html' || !submit) return;
     try { if (new URL(form.action).origin !== 'https://formsubmit.co') return; } catch (_) { return; }
+    // Provenance reçue par e-mail avec la demande (sans la référence du clic),
+    // pour savoir que le visiteur vient de l'annonce, même sans case cochée.
+    var provenance = document.createElement('input');
+    provenance.type = 'hidden';
+    provenance.name = 'Provenance';
+    provenance.value = 'Annonce ChatGPT';
+    form.appendChild(provenance);
     var box = document.createElement('label');
     box.style.cssText = 'display:block;margin:0 0 1rem;font-size:.95rem';
     var choice = document.createElement('input');
