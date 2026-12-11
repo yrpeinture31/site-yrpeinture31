@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   var ENDPOINT = 'https://formsubmit.co/ajax/contact@yrpeinture31.com';
-  var DELAI_MAX = 30000;
+  var DELAI_ATTENTE = 8000;
 
   var css = document.createElement('style');
   css.textContent =
@@ -143,28 +143,42 @@
       });
       delete data._next;
 
-      var ctrl = window.AbortController ? new AbortController() : null;
-      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, DELAI_MAX);
+      // keepalive : la demande continue même si la page Merci s'ouvre avant
+      // la réponse de FormSubmit (qui met parfois près d'une minute à répondre).
+      var body = new URLSearchParams();
+      Object.keys(data).forEach(function (k) { body.append(k, data[k]); });
+      var done = false;
+      function goMerci() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        // Le champ _next peut avoir été complété par mesure-devis.js.
+        var next = form.querySelector('input[name="_next"]');
+        window.location.href = (next && next.value) || 'merci.html';
+      }
+      function stop() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        fail();
+      }
+      // Pas de réponse après quelques secondes : la demande est partie,
+      // FormSubmit la traite en arrière-plan. On ouvre la page Merci.
+      var timer = setTimeout(goMerci, DELAI_ATTENTE);
 
       fetch(ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(data),
-        signal: ctrl ? ctrl.signal : undefined
+        headers: { 'Accept': 'application/json' },
+        body: body,
+        keepalive: true
       })
         .then(function (r) {
           return r.json().catch(function () { return {}; }).then(function (j) {
-            clearTimeout(timer);
-            if (r.ok && String(j.success) === 'true') {
-              // Le champ _next peut avoir été complété par mesure-devis.js.
-              var next = form.querySelector('input[name="_next"]');
-              window.location.href = (next && next.value) || 'merci.html';
-            } else {
-              fail();
-            }
+            if (r.ok && String(j.success) === 'true') goMerci();
+            else stop();
           });
         })
-        .catch(function () { clearTimeout(timer); fail(); });
+        .catch(stop);
     });
   });
 })();
