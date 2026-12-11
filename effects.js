@@ -6,9 +6,17 @@
 
   /* 1. En-tête qui se réduit, bouton retour en haut */
   var totop = document.querySelector('.totop');
+  /* Réduction avec une marge (corrigé le 11/12/2026) : avant, l'en-tête
+     grandissait et rétrécissait en boucle (logo qui « bouge ») près du seuil
+     et sur les pages courtes. Il se réduit après 120 px, reprend sa taille
+     seulement tout en haut, et ne se réduit pas si la page est trop courte. */
+  var shrunk = false;
   function onScroll() {
     var y = window.pageYOffset || document.documentElement.scrollTop;
-    if (header) header.classList.toggle('scrolled', y > 40);
+    var room = document.documentElement.scrollHeight - window.innerHeight;
+    if (!shrunk && y > 120 && room > 300) shrunk = true;
+    else if (shrunk && y < 10) shrunk = false;
+    if (header) header.classList.toggle('scrolled', shrunk);
     if (totop) totop.classList.toggle('show', y > 500);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
