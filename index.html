@@ -299,7 +299,7 @@
   .cmp-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
   .cmp-range:focus-visible~.cmp-line i{outline:3px solid #02214D}
 </style>
-<link rel="stylesheet" href="effects.css?v=14">
+<link rel="stylesheet" href="effects.css?v=15">
 </head>
 <body id="accueil">
 
@@ -730,7 +730,7 @@
     </div>
 
     <!-- Les demandes arrivent par e-mail via FormSubmit (gratuit). -->
-    <form class="qform-home" action="https://formsubmit.co/contact@yrpeinture31.com" method="POST" enctype="multipart/form-data">
+    <form class="qform-home" action="https://formsubmit.co/contact@yrpeinture31.com" method="POST">
       <input type="hidden" name="_subject" value="Nouvelle demande de devis depuis le site (Accueil)">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_next" value="https://www.yrpeinture31.com/merci.html">
@@ -756,7 +756,6 @@
       <div class="field"><label for="surface">Surface approximative <small>(facultatif)</small></label><input id="surface" name="Surface" placeholder="Ex. : 60 m², 3 pièces, une façade…"></div>
       <div class="field"><label for="connu">Comment nous avez-vous connu ? <small>(facultatif)</small></label><select id="connu" name="Comment nous avez-vous connu ?"><option value="">Choisissez…</option><option>Recherche Google</option><option>Google Maps</option><option>ChatGPT</option><option>Facebook</option><option>Instagram</option><option>AlloVoisins</option><option>Bouche-à-oreille / recommandation</option><option>Autre</option></select></div>
       <div class="field"><label for="msg">Votre projet *</label><textarea id="msg" name="Message" required placeholder="Ex. : peinture d'un appartement, murs et plafonds, plafond fissuré dans la chambre…"></textarea></div>
-      <div class="field"><label for="photo">Une photo de votre projet <small>(facultatif)</small></label><input id="photo" class="file" type="file" name="attachment" accept="image/*"><span class="hint">Une photo des pièces ou de la façade nous aide à préparer votre devis.</span></div>
       <label class="consent"><input type="checkbox" required><span>J'accepte que mes informations soient utilisées pour être recontacté(e) au sujet de ma demande de devis. <a href="mentions-legales.html#donnees">Données personnelles</a></span></label>
       <button class="btn" type="submit">Envoyer ma demande</button>    </form>
   </div>
@@ -835,5 +834,6 @@
 </script>
 <script src="effects.js?v=14" defer></script>
 <script src="mesure-devis.js?v=4" defer></script>
+<script src="devis-form.js?v=1" defer></script>
 </body>
 </html>

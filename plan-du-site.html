@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="effects.css?v=14">
+<link rel="stylesheet" href="effects.css?v=15">
 </head>
 <body>
 
@@ -116,7 +116,7 @@
       <p class="trust"><span class="stars" style="--r:4.6" aria-hidden="true"></span> <b>4,6/5</b> · 37 avis clients sur <a href="https://maps.google.com/?cid=15816472238907661222" target="_blank" rel="noopener">Google</a> et <a href="https://www.allovoisins.com/p/yrpeinture31" target="_blank" rel="noopener">AlloVoisins</a></p>
       <p class="cta-btns" style="justify-content:flex-start"><a class="btn btn-line" href="tel:+33647978146">06 47 97 81 46</a></p>
     </div>
-    <form class="qform" action="https://formsubmit.co/contact@yrpeinture31.com" method="POST" enctype="multipart/form-data">
+    <form class="qform" action="https://formsubmit.co/contact@yrpeinture31.com" method="POST">
       <input type="hidden" name="_subject" value="Nouvelle demande de devis depuis le site (Plan du site)">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_next" value="https://www.yrpeinture31.com/merci.html">
@@ -142,7 +142,6 @@
       <div class="field"><label for="q-surface">Surface approximative <small>(facultatif)</small></label><input id="q-surface" name="Surface" placeholder="Ex. : 60 m², 3 pièces, une façade…"></div>
       <div class="field"><label for="q-connu">Comment nous avez-vous connu ? <small>(facultatif)</small></label><select id="q-connu" name="Comment nous avez-vous connu ?"><option value="">Choisissez…</option><option>Recherche Google</option><option>Google Maps</option><option>ChatGPT</option><option>Facebook</option><option>Instagram</option><option>AlloVoisins</option><option>Bouche-à-oreille / recommandation</option><option>Autre</option></select></div>
       <div class="field"><label for="q-msg">Votre projet *</label><textarea id="q-msg" name="Message" required placeholder="Ex. : peinture d'un appartement, murs et plafonds, plafond fissuré dans la chambre…"></textarea></div>
-      <div class="field"><label for="q-photo">Une photo de votre projet <small>(facultatif)</small></label><input id="q-photo" class="file" type="file" name="attachment" accept="image/*"><span class="hint">Une photo des pièces ou de la façade nous aide à préparer votre devis.</span></div>
       <label class="consent"><input type="checkbox" required><span>J'accepte que mes informations soient utilisées pour être recontacté(e) au sujet de ma demande de devis. <a href="mentions-legales.html#donnees">Données personnelles</a></span></label>
       <button class="btn" type="submit">Envoyer ma demande</button>    </form>
   </div>
@@ -220,5 +219,6 @@
   });
 </script>
 <script src="effects.js?v=14" defer></script>
+<script src="devis-form.js?v=1" defer></script>
 </body>
 </html>
