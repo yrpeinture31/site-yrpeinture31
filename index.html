@@ -299,7 +299,7 @@
   .cmp-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
   .cmp-range:focus-visible~.cmp-line i{outline:3px solid #02214D}
 </style>
-<link rel="stylesheet" href="effects.css?v=15">
+<link rel="stylesheet" href="effects.css?v=16">
 </head>
 <body id="accueil">
 
@@ -741,23 +741,10 @@
         <div class="field"><label for="nom">Nom et prénom *</label><input id="nom" name="Nom" required autocomplete="name"></div>
         <div class="field"><label for="tel">Téléphone *</label><input id="tel" name="Téléphone" type="tel" required autocomplete="tel" inputmode="tel" pattern="(?:(?:\+|00)33\s*|0)[1-9](?:[\s.\-]*\d{2}){4}|(?:\+|00)[1-9][\d\s.\-]{7,16}" title="Exemple : 06 12 34 56 78" oninvalid="this.setCustomValidity(this.validity.valueMissing ? 'Veuillez indiquer votre numéro de téléphone.' : 'Veuillez saisir un numéro de téléphone valide, par exemple 06 12 34 56 78.')" oninput="this.setCustomValidity('')"></div>
       </div>
-      <div class="row">
-        <div class="field"><label for="email">E-mail <small>(facultatif)</small></label><input id="email" name="email" type="email" autocomplete="email"></div>
-        <div class="field"><label for="ville">Ville / code postal *</label><input id="ville" name="Ville" required autocomplete="postal-code"></div>
-      </div>
-      <div class="row">
-        <div class="field"><label for="client">Vous êtes *</label><select id="client" name="Client" required><option value="">Choisissez…</option><option>Particulier</option><option>Professionnel</option></select></div>
-        <div class="field"><label for="type">Type de travaux *</label><select id="type" name="Type de travaux" required><option value="">Choisissez…</option><option>Peinture intérieure</option><option>Peinture extérieure / façade</option><option>Peinture décorative / papier peint</option><option>Placo, cloisons, faux plafonds</option><option>Ratissage / enduits</option><option>Revêtements de sol</option><option>Salle de bain (faïence, carrelage)</option><option>Aménagement intérieur</option><option>Nettoyage / traitement de toiture</option><option>Petite plomberie / électricité</option><option>Rénovation complète</option><option>Autre</option></select></div>
-      </div>
-      <div class="row">
-        <div class="field"><label for="delai">Délai souhaité</label><select id="delai" name="Délai souhaité"><option value="">Choisissez…</option><option>Dès que possible</option><option>Dans 1 à 3 mois</option><option>Dans plus de 3 mois</option><option>Je ne sais pas encore</option></select></div>
-        <div class="field"><label for="rappel">Quand vous rappeler ?</label><select id="rappel" name="Moment pour rappeler"><option>Peu importe</option><option>Le matin</option><option>L'après-midi</option><option>En fin de journée</option></select></div>
-      </div>
-      <div class="field"><label for="surface">Surface approximative <small>(facultatif)</small></label><input id="surface" name="Surface" placeholder="Ex. : 60 m², 3 pièces, une façade…"></div>
-      <div class="field"><label for="connu">Comment nous avez-vous connu ? <small>(facultatif)</small></label><select id="connu" name="Comment nous avez-vous connu ?"><option value="">Choisissez…</option><option>Recherche Google</option><option>Google Maps</option><option>ChatGPT</option><option>Facebook</option><option>Instagram</option><option>AlloVoisins</option><option>Bouche-à-oreille / recommandation</option><option>Autre</option></select></div>
-      <div class="field"><label for="msg">Votre projet *</label><textarea id="msg" name="Message" required placeholder="Ex. : peinture d'un appartement, murs et plafonds, plafond fissuré dans la chambre…"></textarea></div>
-      <label class="consent"><input type="checkbox" required><span>J'accepte que mes informations soient utilisées pour être recontacté(e) au sujet de ma demande de devis. <a href="mentions-legales.html#donnees">Données personnelles</a></span></label>
-      <button class="btn" type="submit">Envoyer ma demande</button>    </form>
+      <div class="field"><label for="ville">Ville / code postal *</label><input id="ville" name="Ville" required autocomplete="postal-code"></div>
+      <div class="field"><label for="msg">Votre projet *</label><textarea id="msg" class="short" name="Message" required placeholder="Ex. : peinture d'un salon, rénovation d'une salle de bain…"></textarea></div>
+      <button class="btn" type="submit">Envoyer ma demande</button>
+      <p class="consent-note">En envoyant ce formulaire, vous acceptez d'être recontacté(e) au sujet de votre demande de devis. <a href="mentions-legales.html#donnees">Données personnelles</a></p>    </form>
   </div>
 </section>
 
@@ -834,6 +821,6 @@
 </script>
 <script src="effects.js?v=14" defer></script>
 <script src="mesure-devis.js?v=4" defer></script>
-<script src="devis-form.js?v=2" defer></script>
+<script src="devis-form.js?v=3" defer></script>
 </body>
 </html>

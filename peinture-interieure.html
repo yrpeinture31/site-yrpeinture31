@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="effects.css?v=15">
+<link rel="stylesheet" href="effects.css?v=16">
 </head>
 <body>
 
@@ -226,23 +226,10 @@
         <div class="field"><label for="q-nom">Nom et prénom *</label><input id="q-nom" name="Nom" required autocomplete="name"></div>
         <div class="field"><label for="q-tel">Téléphone *</label><input id="q-tel" name="Téléphone" type="tel" required autocomplete="tel" inputmode="tel" pattern="(?:(?:\+|00)33\s*|0)[1-9](?:[\s.\-]*\d{2}){4}|(?:\+|00)[1-9][\d\s.\-]{7,16}" title="Exemple : 06 12 34 56 78" oninvalid="this.setCustomValidity(this.validity.valueMissing ? 'Veuillez indiquer votre numéro de téléphone.' : 'Veuillez saisir un numéro de téléphone valide, par exemple 06 12 34 56 78.')" oninput="this.setCustomValidity('')"></div>
       </div>
-      <div class="row">
-        <div class="field"><label for="q-email">E-mail <small>(facultatif)</small></label><input id="q-email" name="email" type="email" autocomplete="email"></div>
-        <div class="field"><label for="q-ville">Ville / code postal *</label><input id="q-ville" name="Ville" required autocomplete="postal-code"></div>
-      </div>
-      <div class="row">
-        <div class="field"><label for="q-client">Vous êtes *</label><select id="q-client" name="Client" required><option value="">Choisissez…</option><option>Particulier</option><option>Professionnel</option></select></div>
-        <div class="field"><label for="q-type">Type de travaux *</label><select id="q-type" name="Type de travaux" required><option value="">Choisissez…</option><option selected>Peinture intérieure</option><option>Peinture extérieure / façade</option><option>Peinture décorative / papier peint</option><option>Placo, cloisons, faux plafonds</option><option>Ratissage / enduits</option><option>Revêtements de sol</option><option>Salle de bain (faïence, carrelage)</option><option>Aménagement intérieur</option><option>Nettoyage / traitement de toiture</option><option>Petite plomberie / électricité</option><option>Rénovation complète</option><option>Autre</option></select></div>
-      </div>
-      <div class="row">
-        <div class="field"><label for="q-delai">Délai souhaité</label><select id="q-delai" name="Délai souhaité"><option value="">Choisissez…</option><option>Dès que possible</option><option>Dans 1 à 3 mois</option><option>Dans plus de 3 mois</option><option>Je ne sais pas encore</option></select></div>
-        <div class="field"><label for="q-rappel">Quand vous rappeler ?</label><select id="q-rappel" name="Moment pour rappeler"><option>Peu importe</option><option>Le matin</option><option>L'après-midi</option><option>En fin de journée</option></select></div>
-      </div>
-      <div class="field"><label for="q-surface">Surface approximative <small>(facultatif)</small></label><input id="q-surface" name="Surface" placeholder="Ex. : 60 m², 3 pièces, une façade…"></div>
-      <div class="field"><label for="q-connu">Comment nous avez-vous connu ? <small>(facultatif)</small></label><select id="q-connu" name="Comment nous avez-vous connu ?"><option value="">Choisissez…</option><option>Recherche Google</option><option>Google Maps</option><option>ChatGPT</option><option>Facebook</option><option>Instagram</option><option>AlloVoisins</option><option>Bouche-à-oreille / recommandation</option><option>Autre</option></select></div>
-      <div class="field"><label for="q-msg">Votre projet *</label><textarea id="q-msg" name="Message" required placeholder="Ex. : peinture d'un appartement, murs et plafonds, plafond fissuré dans la chambre…"></textarea></div>
-      <label class="consent"><input type="checkbox" required><span>J'accepte que mes informations soient utilisées pour être recontacté(e) au sujet de ma demande de devis. <a href="mentions-legales.html#donnees">Données personnelles</a></span></label>
-      <button class="btn" type="submit">Envoyer ma demande</button>    </form>
+      <div class="field"><label for="q-ville">Ville / code postal *</label><input id="q-ville" name="Ville" required autocomplete="postal-code"></div>
+      <div class="field"><label for="q-msg">Votre projet *</label><textarea id="q-msg" class="short" name="Message" required placeholder="Ex. : peinture d'un salon, rénovation d'une salle de bain…"></textarea></div>
+      <button class="btn" type="submit">Envoyer ma demande</button>
+      <p class="consent-note">En envoyant ce formulaire, vous acceptez d'être recontacté(e) au sujet de votre demande de devis. <a href="mentions-legales.html#donnees">Données personnelles</a></p>    </form>
   </div>
 </section>
 
@@ -318,6 +305,6 @@
   });
 </script>
 <script src="effects.js?v=14" defer></script>
-<script src="devis-form.js?v=2" defer></script>
+<script src="devis-form.js?v=3" defer></script>
 </body>
 </html>

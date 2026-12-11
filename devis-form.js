@@ -74,7 +74,11 @@
       function (f) { return f.type !== 'hidden' && f.name !== '_honey'; }
     );
     fields.forEach(function (f) {
-      var again = function () { if (f.checkValidity()) clearError(f); };
+      var again = function () {
+        if (!f.checkValidity()) return;
+        clearError(f);
+        if (!form.querySelector('.has-error') && !sending) hideAlert();
+      };
       f.addEventListener('input', again);
       f.addEventListener('change', again);
     });
