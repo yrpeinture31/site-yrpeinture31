@@ -1,5 +1,5 @@
 /* Feuille de style des pages de prestations (YR Peinture & Rénovation 31) */
-:root{--navy:#02214D;--navy-dark:#011836;--orange:#EE570A;--orange-dark:#C94A07;--soft:#F4F5F8;--pale:#DCE3EE;--text:#3A4A66;--radius:22px}
+:root{--navy:#02214D;--navy-dark:#011836;--orange:#EE570A;--orange-dark:#C94A07;--orange-btn:#C44707;--orange-btn-dark:#A33B05;--soft:#F4F5F8;--pale:#DCE3EE;--text:#3A4A66;--radius:22px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Quicksand,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:500;font-size:1.05rem;color:var(--text);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
@@ -13,8 +13,8 @@ section{padding:72px 0}
 .bar{display:block;width:56px;height:3px;background:var(--orange);margin:16px 0 0;border-radius:3px}
 .soft{background:var(--soft)}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:999px;font-family:Montserrat,sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;background:var(--orange);color:#fff;transition:background .15s,transform .15s}
-.btn:hover{background:var(--orange-dark);transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:999px;font-family:Montserrat,sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;background:var(--orange-btn,#C44707);color:#fff;transition:background .15s,transform .15s}
+.btn:hover{background:var(--orange-btn-dark,#A33B05);transform:translateY(-1px)}
 .btn-line{background:transparent;border:2px solid #fff;color:#fff}
 .btn-line:hover{background:rgba(255,255,255,.14)}
 

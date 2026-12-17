@@ -60,6 +60,8 @@
     --navy-dark:#011836;
     --orange:#EE570A;
     --orange-dark:#C94A07;
+    --orange-btn:#C44707;
+    --orange-btn-dark:#A33B05;
     --soft:#F4F5F8;
     --pale:#DCE3EE;
     --text:#3A4A66;
@@ -80,8 +82,8 @@
   .bar{display:block;width:56px;height:3px;background:var(--orange);margin:16px auto 0;border-radius:3px}
 
   /* Boutons en forme de pilule */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:999px;font-family:Montserrat,sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;background:var(--orange);color:#fff;transition:background .15s,transform .15s}
-  .btn:hover{background:var(--orange-dark);transform:translateY(-1px)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:999px;font-family:Montserrat,sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;background:var(--orange-btn,#C44707);color:#fff;transition:background .15s,transform .15s}
+  .btn:hover{background:var(--orange-btn-dark,#A33B05);transform:translateY(-1px)}
   .btn-line{background:transparent;border:2px solid #fff;color:#fff}
   .btn-line:hover{background:rgba(255,255,255,.14)}
 
@@ -301,7 +303,7 @@
   .cmp-range:focus-visible~.cmp-line i{outline:3px solid #02214D}
 </style>
 <link rel="preload" as="image" href="photos/webp/hero-1280.webp" fetchpriority="high">
-<link rel="stylesheet" href="effects.css?v=17">
+<link rel="stylesheet" href="effects.css?v=18">
 </head>
 <body id="accueil">
 

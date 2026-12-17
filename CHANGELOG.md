@@ -1,5 +1,11 @@
 # Historique des modifications
 
+## 17/12/2026 – Boutons orange plus foncés (accord de Yasen)
+- Boutons (« Demander un devis », etc.) : orange plus foncé `#C44707` au lieu de `#EE570A`, survol `#A33B05`. Texte blanc plus lisible (contraste 4,9 au lieu de 3,5).
+- Même orange foncé pour les étiquettes du blog, les ronds de la page merci, le bouton des mentions légales et les survols (flèches, réseaux, haut de page).
+- Les petits traits et accents orange restent `#EE570A`.
+- Versions : `site.css?v=3`, `effects.css?v=18`.
+
 ## 17/12/2026 – Réparation et surveillance
 - **Panne de publication** : GitHub Pages servait 134 fichiers vides (photos, logo, pages, CSS, JS). Republication du site.
 - Version des fichiers communs augmentée (`effects.css?v=17`, `effects.js?v=16`, `site.css?v=2`, scripts de devis) pour éviter les copies vides en cache sur les téléphones.
