@@ -11,7 +11,7 @@ const root = path.resolve('.');
 const out = 'photos/webp';
 fs.mkdirSync(out, { recursive: true });
 const pages = fs.readdirSync(root).filter(f => f.endsWith('.html'));
-const WIDTHS = [640, 1280];
+const WIDTHS = [640, 960, 1280];
 
 // 1. Photos utilisées
 const used = new Set();
@@ -60,6 +60,8 @@ for (const p of pages) {
   let i = 0, mismatch = false;
   h = h.replace(/<img\b[^>]*>/gi, tag => {
     const k = i++;
+    // on recalcule les versions déjà présentes (relance de l'outil)
+    tag = tag.replace(/ srcset="photos\/webp\/[^"]*"/, '').replace(/ sizes="[^"]*"/, '');
     const src = (tag.match(/\ssrc="([^"]+)"/) || [])[1];
     if (!src || !manifest[src] || /\ssrcset=/.test(tag)) return tag;
     const m = mob[p][k], d = desk[p][k];

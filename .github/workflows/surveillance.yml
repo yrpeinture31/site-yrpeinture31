@@ -13,7 +13,7 @@ on:
     - cron: '7 6 * * *'   # 7 h 07 à Paris en heure d'hiver
   workflow_dispatch:
   workflow_run:
-    workflows: ['pages build and deployment']
+    workflows: ['pages build and deployment', 'pages-build-deployment']
     types: [completed]
 
 permissions:

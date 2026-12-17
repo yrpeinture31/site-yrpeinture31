@@ -17,3 +17,4 @@
 - Sitemap : dates mises à jour.
 - Ajout des tests (`tests/`), de l'outil d'optimisation des photos (`outils/`), de la surveillance quotidienne et des tests avant publication (`.github/workflows/`), de la documentation.
 - Sauvegarde : étiquette `sauvegarde-avant-reparation-2026-12-17`.
+- Suite : logo allégé (`assets/logo-horizontal-600.png`, 490 Ko → 27 Ko par page), taille intermédiaire 960 px pour les photos, correction des fichiers de surveillance GitHub Actions (YAML, déclencheur après publication).
