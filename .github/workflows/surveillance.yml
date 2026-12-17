@@ -110,7 +110,9 @@ jobs:
       - name: Lighthouse (téléphone)
         if: steps.when.outputs.run == 'true'
         continue-on-error: true
-        run: npx -y lighthouse@12 https://www.yrpeinture31.com/ --chrome-flags="--headless=new --no-sandbox" --form-factor=mobile --output=json --output-path=rapports/tmp/lighthouse.json --quiet
+        run: |
+          npx -y lighthouse@12 https://www.yrpeinture31.com/ --chrome-flags="--headless=new --no-sandbox" --form-factor=mobile --output=json --output-path=rapports/tmp/lighthouse-index.json --quiet || true
+          npx -y lighthouse@12 https://www.yrpeinture31.com/realisations.html --chrome-flags="--headless=new --no-sandbox" --form-factor=mobile --output=json --output-path=rapports/tmp/lighthouse-realisations.json --quiet || true
 
       - name: Dépendances
         if: steps.when.outputs.run == 'true'
