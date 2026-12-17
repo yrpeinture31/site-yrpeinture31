@@ -75,7 +75,18 @@ header.scrolled .nav img{height:40px}
 .totop.show{opacity:1;visibility:visible}
 .totop:hover{transform:translateY(-3px);background:var(--orange,#EE570A)}
 .totop svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-@media (max-width:860px){.wa{bottom:84px}.totop{bottom:148px}}
+/* Téléphone (17/12/2026) : WhatsApp rejoint la barre du bas « Appeler / Devis »,
+   il ne flotte plus sur le texte. Le bouton « haut de page » est plus petit et collé à la barre. */
+@media (max-width:860px){
+  .wa{bottom:84px}
+  .totop{bottom:80px;right:12px;width:40px;height:40px;opacity:0}
+  .totop.show{opacity:.9}
+  .mobile-bar{align-items:stretch}
+  .mobile-bar .btn{min-width:0;white-space:normal;text-align:center;line-height:1.2}
+  .mobile-bar .wa{position:static;flex:0 0 50px;width:50px;height:auto;min-height:46px;border-radius:12px;box-shadow:none;transform:none}
+  .mobile-bar .wa svg{width:26px;height:26px}
+}
+@media (max-width:380px){.mobile-bar{gap:8px;padding:8px 10px}.mobile-bar .btn{font-size:.84rem;padding:12px 6px}}
 
 /* Page des réalisations : filtres et cartes */
 .filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 8px}
@@ -176,8 +187,12 @@ a.stat:hover b{color:var(--orange,#EE570A)}
 .car-prev{left:-14px}.car-next{right:-14px}
 @media (max-width:600px){.car-prev{left:2px}.car-next{right:2px}}
 .car-dots{display:flex;gap:8px;justify-content:center;margin-top:12px}
-.car-dots button{width:10px;height:10px;border-radius:50%;border:0;background:var(--pale,#DCE3EE);cursor:pointer;padding:0}
-.car-dots button.on{background:var(--orange,#EE570A)}
+/* Points des carrousels : zone tactile de 24 px (WCAG 2.2), point visible de 10 px (17/12/2026) */
+.car-dots{gap:2px}
+.car-dots button{width:24px;height:24px;border:0;background:none;cursor:pointer;padding:0;display:grid;place-items:center}
+.car-dots button::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--pale,#DCE3EE)}
+.car-dots button.on::before{background:var(--orange,#EE570A)}
+.car-dots button:focus-visible{outline:2px solid var(--navy,#02214D);outline-offset:1px;border-radius:50%}
 
 @media (prefers-reduced-motion:reduce){
   .rv{opacity:1;transform:none;transition:none}

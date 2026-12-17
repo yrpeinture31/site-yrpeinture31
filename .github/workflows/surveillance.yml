@@ -1,0 +1,167 @@
+# Surveillance quotidienne du site www.yrpeinture31.com
+# - tous les jours à 7 h (heure de Paris), été comme hiver ;
+# - après chaque publication GitHub Pages ;
+# - à la demande (onglet Actions > Surveillance du site > Run workflow).
+# En cas de fichiers servis vides (panne de GitHub Pages déjà vue le 13/12/2026),
+# la surveillance relance la publication, attend, puis revérifie.
+# En cas de problème critique : ticket « Alerte site » ouvert (e-mail de GitHub) + exécution en échec.
+name: Surveillance du site
+
+on:
+  schedule:
+    - cron: '7 5 * * *'   # 7 h 07 à Paris en heure d'été
+    - cron: '7 6 * * *'   # 7 h 07 à Paris en heure d'hiver
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['pages build and deployment']
+    types: [completed]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency:
+  group: surveillance
+  cancel-in-progress: false
+
+jobs:
+  surveillance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Est-ce bien 7 h à Paris ?
+        id: when
+        run: |
+          OFF=$(TZ=Europe/Paris date +%z)
+          RUN=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "${{ github.event.schedule }}" = "7 5 * * *" ] && [ "$OFF" != "+0200" ]; then RUN=false; fi
+            if [ "${{ github.event.schedule }}" = "7 6 * * *" ] && [ "$OFF" != "+0100" ]; then RUN=false; fi
+          fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+          echo "Décalage Paris $OFF, exécution : $RUN"
+
+      - uses: actions/checkout@v4
+        if: steps.when.outputs.run == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.when.outputs.run == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installation des outils de test
+        if: steps.when.outputs.run == 'true'
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Attente du cache (après une publication)
+        if: steps.when.outputs.run == 'true' && github.event_name == 'workflow_run'
+        run: sleep 600
+
+      - name: Contrôle des fichiers publiés
+        id: live
+        if: steps.when.outputs.run == 'true'
+        continue-on-error: true
+        run: node tests/check-live.mjs
+
+      - name: Réparation automatique (republication GitHub Pages)
+        id: repair
+        if: steps.when.outputs.run == 'true' && steps.live.outcome == 'failure' && github.event_name != 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          EMPTY=$(node -e "console.log((require('./rapports/tmp/check-live.json').emptyFiles||[]).length)")
+          if [ "$EMPTY" = "0" ]; then echo "Pas de fichiers vides : pas de réparation automatique."; exit 0; fi
+          for TRY in 1 2; do
+            echo "Fichiers vides : $EMPTY. Relance de la publication (essai $TRY)."
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+            for i in $(seq 1 40); do
+              S=$(gh api "repos/${{ github.repository }}/pages/builds/latest" --jq .status || echo unknown)
+              [ "$S" = "built" ] && break; [ "$S" = "errored" ] && break; sleep 15
+            done
+            echo "Publication : $S. Attente de la fin du cache (11 min)."
+            sleep 660
+            if node tests/check-live.mjs; then
+              echo "Republication automatique réussie (essai $TRY) : $EMPTY fichiers vides réparés." > rapports/tmp/reparation.txt
+              echo "fixed=true" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            EMPTY=$(node -e "console.log((require('./rapports/tmp/check-live.json').emptyFiles||[]).length)")
+          done
+          echo "Republication automatique tentée 2 fois, sans succès." > rapports/tmp/reparation.txt
+
+      - name: Récupération des références visuelles
+        if: steps.when.outputs.run == 'true'
+        run: |
+          git fetch origin surveillance:surveillance 2>/dev/null && git show surveillance:reference.tar.gz > /tmp/ref.tgz 2>/dev/null && tar -xzf /tmp/ref.tgz || echo "Pas encore de référence visuelle."
+
+      - name: Tests navigateur du site publié
+        id: pw
+        if: steps.when.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          BASE_URL: https://www.yrpeinture31.com/
+          VISUEL: '1'
+        run: |
+          if [ -d tests/reference ]; then npx playwright test; else npx playwright test --update-snapshots; fi
+
+      - name: Lighthouse (téléphone)
+        if: steps.when.outputs.run == 'true'
+        continue-on-error: true
+        run: npx -y lighthouse@12 https://www.yrpeinture31.com/ --chrome-flags="--headless=new --no-sandbox" --form-factor=mobile --output=json --output-path=rapports/tmp/lighthouse.json --quiet
+
+      - name: Dépendances
+        if: steps.when.outputs.run == 'true'
+        continue-on-error: true
+        run: npm audit --audit-level=high || echo "::warning::Dépendance vulnérable détectée"
+
+      - name: Rapport
+        id: report
+        if: steps.when.outputs.run == 'true'
+        run: |
+          D=$(TZ=Europe/Paris date +%Y-%m-%d_%Hh%M)
+          node tests/rapport.mjs rapports/tmp/rapport.md
+          cat rapports/tmp/rapport.md >> "$GITHUB_STEP_SUMMARY"
+          echo "etat=$(cat rapports/tmp/etat.txt)" >> "$GITHUB_OUTPUT"
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+
+      - name: Archivage du rapport (branche surveillance)
+        if: steps.when.outputs.run == 'true'
+        run: |
+          D="${{ steps.report.outputs.date }}"
+          git config user.name "surveillance-site"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf /tmp/s && git worktree add /tmp/s surveillance 2>/dev/null || (git worktree add --orphan -b surveillance /tmp/s)
+          mkdir -p /tmp/s/rapports
+          cp rapports/tmp/rapport.md "/tmp/s/rapports/$D.md"
+          { echo "- $D : $(cat rapports/tmp/etat.txt)"; cat /tmp/s/journal.md 2>/dev/null; } | head -400 > /tmp/j && mv /tmp/j /tmp/s/journal.md
+          if [ -d tests/reference ]; then tar -czf /tmp/s/reference.tar.gz tests/reference; fi
+          cd /tmp/s && git add -A && git commit -qm "Rapport de surveillance $D" && git push -q origin surveillance || echo "Rien à archiver"
+
+      - name: Alerte (ticket GitHub)
+        if: steps.when.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          OPEN=$(gh issue list --label alerte-site --state open --json number --jq '.[0].number' 2>/dev/null || true)
+          if [ "${{ steps.report.outputs.etat }}" = "critique" ]; then
+            gh label create alerte-site --color D93F0B --description "Problème détecté par la surveillance" 2>/dev/null || true
+            if [ -n "$OPEN" ]; then gh issue comment "$OPEN" --body-file rapports/tmp/rapport.md
+            else gh issue create --title "🚨 Alerte site : problème détecté le ${{ steps.report.outputs.date }}" --label alerte-site --body-file rapports/tmp/rapport.md; fi
+            exit 1
+          elif [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" --comment "✅ Tout fonctionne à nouveau (${{ steps.report.outputs.date }})."
+          fi
+
+      - name: Captures et détails
+        if: always() && steps.when.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: surveillance-${{ github.run_id }}
+          path: |
+            rapports/tmp/
+            playwright-report/
+            test-results/
+          retention-days: 30

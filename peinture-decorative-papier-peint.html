@@ -16,9 +16,11 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="effects.css?v=16">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"></noscript>
+<link rel="preload" as="image" href="photos/webp/deco-panoramique-1280.webp" fetchpriority="high">
+<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="effects.css?v=17">
 </head>
 <body>
 
@@ -62,7 +64,7 @@
   </div>
 </header>
 
-<section class="page-hero" style="background-image:linear-gradient(rgba(2,33,77,.72),rgba(2,33,77,.72)),url('photos/deco-panoramique.jpg')">
+<section class="page-hero" style="background-image:linear-gradient(rgba(2,33,77,.72),rgba(2,33,77,.72)),url('photos/webp/deco-panoramique-1280.webp')">
   <div class="container">
     <p class="crumbs"><a href="index.html">Accueil</a> &rsaquo; Aménagement &rsaquo; Peinture décorative et papier peint</p>
     <h1>Peinture décorative et papier peint</h1>
@@ -86,9 +88,9 @@
       <p style="margin-top:22px"><a class="btn" href="#devis">Demander un devis</a></p>
     </div>
     <div class="photos">
-      <img class="photo" src="photos/p2-f13.jpg" alt="Peinture décorative et papier peint - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
-      <img class="thumb" src="photos/t-decoration-murs_0924.jpg" alt="Peinture décorative et papier peint - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
-      <img class="thumb" src="photos/p2-f10.jpg" alt="Peinture décorative et papier peint - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="photo" src="photos/p2-f13.jpg" srcset="photos/webp/p2-f13-640.webp 620w" sizes="(max-width: 860px) 90vw, 481px" alt="Peinture décorative et papier peint - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="thumb" src="photos/t-decoration-murs_0924.jpg" srcset="photos/webp/t-decoration-murs_0924-640.webp 640w, photos/webp/t-decoration-murs_0924-1280.webp 1280w" sizes="(max-width: 860px) 44vw, 234px" alt="Peinture décorative et papier peint - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="thumb" src="photos/p2-f10.jpg" srcset="photos/webp/p2-f10-640.webp 640w, photos/webp/p2-f10-1280.webp 1050w" sizes="(max-width: 860px) 44vw, 234px" alt="Peinture décorative et papier peint - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
     </div>
   </div>
 </section>
@@ -110,28 +112,28 @@
   <div class="container">
     <div class="center"><h2>Nos chantiers</h2><span class="bar" style="margin:14px auto 0"></span></div>
     <div class="pairs">
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/t-pair917.jpg" alt="Mur effet terre cuite - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/t-pair920.jpg" alt="Mur effet terre cuite - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Mur effet terre cuite</h3><p class="pair-desc">Peinture à la chaux, brossée, à effet terre cuite.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/t-pair712.jpg" alt="Salon et arche - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/t-pair741.jpg" alt="Salon et arche - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Salon et arche</h3><p class="pair-desc">Préparation et peinture des murs d'un salon et de son arche, pose d'un sol en parquet stratifié.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/t-pair711.jpg" alt="Mur teinte terre cuite - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/t-pair740.jpg" alt="Mur teinte terre cuite - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Mur teinte terre cuite</h3><p class="pair-desc">Mur bleu-vert repeint dans une teinte terre cuite.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/t-pair732.jpg" alt="Couloir - apres" loading="lazy"><img class="cmp-before" src="photos/t-pair722.jpg" alt="Couloir - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Couloir</h3><p class="pair-desc">Préparation des murs, puis peinture d'une teinte sobre à la place de la peinture vive.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/p2-f02.jpg" alt="Couloir : papier peint décollé - apres" loading="lazy"><img class="cmp-before" src="photos/p2-f01.jpg" alt="Couloir : papier peint décollé - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Couloir : papier peint décollé</h3><p class="pair-desc">Dépose du papier peint, puis peinture du couloir.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/p2-f04.jpg" alt="Couloir : finition patinée - apres" loading="lazy"><img class="cmp-before" src="photos/p2-f03.jpg" alt="Couloir : finition patinée - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Couloir : finition patinée</h3><p class="pair-desc">Dépose d'un papier peint abîmé, puis finition patinée.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/p2-d5.jpg" alt="Couloir : du papier peint vert au miroir - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/p2-d9.jpg" alt="Couloir : du papier peint vert au miroir - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Couloir : du papier peint vert au miroir</h3><p class="pair-desc">Papier peint vert déposé, couloir repeint.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/p2-d6.jpg" alt="Entrée : papier peint retiré - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/p2-d8.jpg" alt="Entrée : papier peint retiré - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Entrée : papier peint retiré</h3><p class="pair-desc">Dépose du papier peint, murs lisses et portes blanches.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/t-pair917.jpg" srcset="photos/webp/t-pair917-640.webp 640w, photos/webp/t-pair917-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Mur effet terre cuite - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/t-pair920.jpg" srcset="photos/webp/t-pair920-640.webp 640w, photos/webp/t-pair920-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Mur effet terre cuite - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Mur effet terre cuite</h3><p class="pair-desc">Peinture à la chaux, brossée, à effet terre cuite.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/t-pair712.jpg" srcset="photos/webp/t-pair712-640.webp 640w, photos/webp/t-pair712-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Salon et arche - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/t-pair741.jpg" srcset="photos/webp/t-pair741-640.webp 640w, photos/webp/t-pair741-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Salon et arche - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Salon et arche</h3><p class="pair-desc">Préparation et peinture des murs d'un salon et de son arche, pose d'un sol en parquet stratifié.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/t-pair711.jpg" srcset="photos/webp/t-pair711-640.webp 640w, photos/webp/t-pair711-1280.webp 1050w" sizes="(max-width: 860px) 45vw, 271px" alt="Mur teinte terre cuite - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/t-pair740.jpg" srcset="photos/webp/t-pair740-640.webp 640w, photos/webp/t-pair740-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Mur teinte terre cuite - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Mur teinte terre cuite</h3><p class="pair-desc">Mur bleu-vert repeint dans une teinte terre cuite.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/t-pair732.jpg" srcset="photos/webp/t-pair732-640.webp 640w, photos/webp/t-pair732-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 545px" alt="Couloir - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/t-pair722.jpg" srcset="photos/webp/t-pair722-640.webp 640w, photos/webp/t-pair722-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 545px" alt="Couloir - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Couloir</h3><p class="pair-desc">Préparation des murs, puis peinture d'une teinte sobre à la place de la peinture vive.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/p2-f02.jpg" srcset="photos/webp/p2-f02-640.webp 640w, photos/webp/p2-f02-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Couloir : papier peint décollé - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/p2-f01.jpg" srcset="photos/webp/p2-f01-640.webp 640w, photos/webp/p2-f01-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Couloir : papier peint décollé - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Couloir : papier peint décollé</h3><p class="pair-desc">Dépose du papier peint, puis peinture du couloir.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/p2-f04.jpg" srcset="photos/webp/p2-f04-640.webp 640w, photos/webp/p2-f04-1280.webp 1200w" sizes="(max-width: 860px) 90vw, 545px" alt="Couloir : finition patinée - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/p2-f03.jpg" srcset="photos/webp/p2-f03-640.webp 640w, photos/webp/p2-f03-1280.webp 1200w" sizes="(max-width: 860px) 90vw, 545px" alt="Couloir : finition patinée - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Couloir : finition patinée</h3><p class="pair-desc">Dépose d'un papier peint abîmé, puis finition patinée.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/p2-d5.jpg" srcset="photos/webp/p2-d5-640.webp 640w, photos/webp/p2-d5-1280.webp 1050w" sizes="(max-width: 860px) 45vw, 271px" alt="Couloir : du papier peint vert au miroir - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/p2-d9.jpg" srcset="photos/webp/p2-d9-640.webp 640w, photos/webp/p2-d9-1280.webp 1050w" sizes="(max-width: 860px) 45vw, 271px" alt="Couloir : du papier peint vert au miroir - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Couloir : du papier peint vert au miroir</h3><p class="pair-desc">Papier peint vert déposé, couloir repeint.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/p2-d6.jpg" srcset="photos/webp/p2-d6-640.webp 640w, photos/webp/p2-d6-1280.webp 1050w" sizes="(max-width: 860px) 45vw, 271px" alt="Entrée : papier peint retiré - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/p2-d8.jpg" srcset="photos/webp/p2-d8-640.webp 640w, photos/webp/p2-d8-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Entrée : papier peint retiré - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Entrée : papier peint retiré</h3><p class="pair-desc">Dépose du papier peint, murs lisses et portes blanches.</p></article>
     </div>
     <div class="ba-grid one">
-      <img src="photos/p2-f16.jpg" alt="Avant / apres - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/p2-f16.jpg" srcset="photos/webp/p2-f16-640.webp 640w, photos/webp/p2-f16-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 640px" alt="Avant / apres - Peinture décorative et papier peint" loading="lazy">
     </div>
     <h3 class="gal-title">Autres chantiers</h3>
     <div class="gal">
-      <img src="photos/t-decoration-murs_0921.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
-      <img src="photos/t-decoration-murs_0705.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
-      <img src="photos/p2-f14.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
-      <img src="photos/p2-f15.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
-      <img src="photos/p2-f11.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
-      <img src="photos/p2-d3.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
-      <img src="photos/p2-d4.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
-      <img src="photos/p2-d7.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/t-decoration-murs_0921.jpg" srcset="photos/webp/t-decoration-murs_0921-640.webp 640w, photos/webp/t-decoration-murs_0921-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/t-decoration-murs_0705.jpg" srcset="photos/webp/t-decoration-murs_0705-640.webp 640w, photos/webp/t-decoration-murs_0705-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/p2-f14.jpg" srcset="photos/webp/p2-f14-640.webp 620w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/p2-f15.jpg" srcset="photos/webp/p2-f15-640.webp 620w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/p2-f11.jpg" srcset="photos/webp/p2-f11-640.webp 620w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/p2-d3.jpg" srcset="photos/webp/p2-d3-640.webp 640w, photos/webp/p2-d3-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/p2-d4.jpg" srcset="photos/webp/p2-d4-640.webp 640w, photos/webp/p2-d4-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
+      <img decoding="async" src="photos/p2-d7.jpg" srcset="photos/webp/p2-d7-640.webp 640w, photos/webp/p2-d7-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture décorative et papier peint" loading="lazy">
     </div>
   </div>
 </section>
@@ -141,11 +143,11 @@
   <div class="container">
     <div class="center"><h2>Comment se passe votre chantier</h2><span class="bar" style="margin:14px auto 0"></span></div>
     <div class="steps">
-      <div class="num-item"><div class="n">1</div><div><h4>Demande de devis</h4><p>Vous nous décrivez votre projet par téléphone ou avec le formulaire.</p></div></div>
-      <div class="num-item"><div class="n">2</div><div><h4>Rendez-vous sur place</h4><p>Nous venons voir les lieux, puis nous vous remettons un devis écrit et détaillé.</p></div></div>
-      <div class="num-item"><div class="n">3</div><div><h4>Début des travaux</h4><p>Nous protégeons vos sols et votre mobilier, puis nous suivons le planning convenu.</p></div></div>
-      <div class="num-item"><div class="n">4</div><div><h4>Suivi de chantier</h4><p>Yasen suit votre chantier et répond à vos questions tout au long des travaux.</p></div></div>
-      <div class="num-item"><div class="n">5</div><div><h4>Fin des travaux</h4><p>Nous nettoyons le chantier et vous remettons vos pièces prêtes à vivre.</p></div></div>
+      <div class="num-item"><div class="n">1</div><div><h3>Demande de devis</h3><p>Vous nous décrivez votre projet par téléphone ou avec le formulaire.</p></div></div>
+      <div class="num-item"><div class="n">2</div><div><h3>Rendez-vous sur place</h3><p>Nous venons voir les lieux, puis nous vous remettons un devis écrit et détaillé.</p></div></div>
+      <div class="num-item"><div class="n">3</div><div><h3>Début des travaux</h3><p>Nous protégeons vos sols et votre mobilier, puis nous suivons le planning convenu.</p></div></div>
+      <div class="num-item"><div class="n">4</div><div><h3>Suivi de chantier</h3><p>Yasen suit votre chantier et répond à vos questions tout au long des travaux.</p></div></div>
+      <div class="num-item"><div class="n">5</div><div><h3>Fin des travaux</h3><p>Nous nettoyons le chantier et vous remettons vos pièces prêtes à vivre.</p></div></div>
     </div>
   </div>
 </section>
@@ -195,7 +197,7 @@
       <input type="hidden" name="_next" value="https://www.yrpeinture31.com/merci.html">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="Page" value="Peinture décorative et papier peint">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas remplir ce champ" aria-hidden="true">
       <div class="row">
         <div class="field"><label for="q-nom">Nom et prénom *</label><input id="q-nom" name="Nom" required autocomplete="name"></div>
         <div class="field"><label for="q-tel">Téléphone *</label><input id="q-tel" name="Téléphone" type="tel" required autocomplete="tel" inputmode="tel" pattern="(?:(?:\+|00)33\s*|0)[1-9](?:[\s.\-]*\d{2}){4}|(?:\+|00)[1-9][\d\s.\-]{7,16}" title="Exemple : 06 12 34 56 78" oninvalid="this.setCustomValidity(this.validity.valueMissing ? 'Veuillez indiquer votre numéro de téléphone.' : 'Veuillez saisir un numéro de téléphone valide, par exemple 06 12 34 56 78.')" oninput="this.setCustomValidity('')"></div>
@@ -278,7 +280,7 @@
     else if (t.tagName === 'A') { m.classList.remove('open'); b.setAttribute('aria-expanded', false); }
   });
 </script>
-<script src="effects.js?v=15" defer></script>
-<script src="devis-form.js?v=3" defer></script>
+<script src="effects.js?v=16" defer></script>
+<script src="devis-form.js?v=4" defer></script>
 </body>
 </html>

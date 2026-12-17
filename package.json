@@ -1,0 +1,13 @@
+{
+  "name": "site-yrpeinture31",
+  "private": true,
+  "description": "Site YR Peinture & Rénovation 31 – tests et surveillance",
+  "scripts": {
+    "serve": "node tests/serve.mjs",
+    "test": "playwright test",
+    "check:live": "node tests/check-live.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}

@@ -25,6 +25,19 @@
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
   });
 
+  /* 1 bis. Téléphone : le bouton WhatsApp va dans la barre du bas (17/12/2026),
+     pour ne plus masquer le texte. Sans JavaScript, il reste flottant. */
+  var wa = document.querySelector('.wa'), mbar = document.querySelector('.mobile-bar');
+  if (wa && mbar) {
+    var mq = window.matchMedia('(max-width: 860px)');
+    var placeWa = function () {
+      if (mq.matches) { if (wa.parentNode !== mbar) mbar.insertBefore(wa, mbar.children[1] || null); }
+      else if (wa.parentNode === mbar) document.body.insertBefore(wa, mbar);
+    };
+    placeWa();
+    if (mq.addEventListener) mq.addEventListener('change', placeWa); else if (mq.addListener) mq.addListener(placeWa);
+  }
+
   /* 2 et 3 retirés le 06/12/2026 : plus d'apparition en fondu au défilement
      ni de compteurs animés. Tout s'affiche tout de suite, avec les vrais chiffres. */
 

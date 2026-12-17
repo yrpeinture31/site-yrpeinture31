@@ -16,9 +16,11 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="effects.css?v=16">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"></noscript>
+<link rel="preload" as="image" href="photos/webp/platrerie-1280.webp" fetchpriority="high">
+<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="effects.css?v=17">
 </head>
 <body>
 
@@ -62,7 +64,7 @@
   </div>
 </header>
 
-<section class="page-hero" style="background-image:linear-gradient(rgba(2,33,77,.72),rgba(2,33,77,.72)),url('photos/platrerie.jpg')">
+<section class="page-hero" style="background-image:linear-gradient(rgba(2,33,77,.72),rgba(2,33,77,.72)),url('photos/webp/platrerie-1280.webp')">
   <div class="container">
     <p class="crumbs"><a href="index.html">Accueil</a> &rsaquo; Rénovation &rsaquo; Ratissage et finitions A, B, C</p>
     <h1>Ratissage et finitions A, B, C</h1>
@@ -85,9 +87,9 @@
       <p style="margin-top:22px"><a class="btn" href="#devis">Demander un devis</a></p>
     </div>
     <div class="photos">
-      <img class="photo" src="photos/t-placo-platrerie_0480.jpg" alt="Ratissage et finitions A, B, C - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
-      <img class="thumb" src="photos/p2-g05.jpg" alt="Ratissage et finitions A, B, C - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
-      <img class="thumb" src="photos/t-placo-platrerie_0940.jpg" alt="Ratissage et finitions A, B, C - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="photo" src="photos/t-placo-platrerie_0480.jpg" srcset="photos/webp/t-placo-platrerie_0480-640.webp 640w, photos/webp/t-placo-platrerie_0480-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 481px" alt="Ratissage et finitions A, B, C - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="thumb" src="photos/p2-g05.jpg" srcset="photos/webp/p2-g05-640.webp 640w, photos/webp/p2-g05-1280.webp 1050w" sizes="(max-width: 860px) 44vw, 234px" alt="Ratissage et finitions A, B, C - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="thumb" src="photos/t-placo-platrerie_0940.jpg" srcset="photos/webp/t-placo-platrerie_0940-640.webp 640w, photos/webp/t-placo-platrerie_0940-1280.webp 1050w" sizes="(max-width: 860px) 44vw, 234px" alt="Ratissage et finitions A, B, C - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
     </div>
   </div>
 </section>
@@ -109,25 +111,25 @@
   <div class="container">
     <div class="center"><h2>Nos chantiers</h2><span class="bar" style="margin:14px auto 0"></span></div>
     <div class="pairs">
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/ratissage-couloir-avant.jpg" alt="Détapissage et ratissage d'un couloir - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/ratissage-couloir-apres.jpg" alt="Détapissage et ratissage d'un couloir - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Détapissage et ratissage d'un couloir</h3><p class="pair-desc">Dépose du papier peint, ratissage des murs et peinture.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/couloir2-avant.jpg" alt="Murs d'un couloir - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/couloir2-apres.jpg" alt="Murs d'un couloir - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Murs d'un couloir</h3><p class="pair-desc">Ratissage des murs abîmés, puis peinture.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/t-pair29.jpg" alt="Salle d'eau : plafond et murs - apres" loading="lazy"><img class="cmp-before" src="photos/t-pair22.jpg" alt="Salle d'eau : plafond et murs - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Salle d'eau : plafond et murs</h3><p class="pair-desc">Plafond présentant moisissures et salpêtre : nettoyage et traitement anti-moisissure, puis ratissage du plafond et des murs avant peinture.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/t-pair27.jpg" alt="Salle d'eau : murs - apres" loading="lazy"><img class="cmp-before" src="photos/t-pair25.jpg" alt="Salle d'eau : murs - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Salle d'eau : murs</h3><p class="pair-desc">Ratissage des murs, puis peinture.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/p2-h16.jpg" alt="Cuisine : le plafond - apres" loading="lazy"><img class="cmp-before" src="photos/p2-h18.jpg" alt="Cuisine : le plafond - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Cuisine : le plafond</h3><p class="pair-desc">Préparation et ratissage du plafond écaillé, puis peinture blanche.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/p2-h17.jpg" alt="Cuisine : plafond très abîmé - apres" loading="lazy"><img class="cmp-before" src="photos/p2-h19.jpg" alt="Cuisine : plafond très abîmé - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Cuisine : plafond très abîmé</h3><p class="pair-desc">Reprise du plafond au ratissage, puis peinture.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/t-chambre-avant-plafond-1.jpg" alt="Chambre mansardée : le plafond - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/t-chambre-apres-armoire.jpg" alt="Chambre mansardée : le plafond - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Chambre mansardée : le plafond</h3><p class="pair-desc">Plafond très fissuré et très dégradé : pose d'une grille fibrée FibaTape, enduit en deux couches, puis peinture.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/p2-g04.jpg" alt="Plafond après dégât des eaux - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/p2-g03.jpg" alt="Plafond après dégât des eaux - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Plafond après dégât des eaux</h3><p class="pair-desc">Reprise des zones abîmées du plafond, puis finitions du couloir.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/ratissage-couloir-avant.jpg" srcset="photos/webp/ratissage-couloir-avant-640.webp 640w, photos/webp/ratissage-couloir-avant-1280.webp 1080w" sizes="(max-width: 860px) 45vw, 271px" alt="Détapissage et ratissage d'un couloir - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/ratissage-couloir-apres.jpg" srcset="photos/webp/ratissage-couloir-apres-640.webp 640w, photos/webp/ratissage-couloir-apres-1280.webp 1080w" sizes="(max-width: 860px) 45vw, 271px" alt="Détapissage et ratissage d'un couloir - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Détapissage et ratissage d'un couloir</h3><p class="pair-desc">Dépose du papier peint, ratissage des murs et peinture.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/couloir2-avant.jpg" srcset="photos/webp/couloir2-avant-640.webp 640w, photos/webp/couloir2-avant-1280.webp 1080w" sizes="(max-width: 860px) 45vw, 271px" alt="Murs d'un couloir - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/couloir2-apres.jpg" srcset="photos/webp/couloir2-apres-640.webp 640w, photos/webp/couloir2-apres-1280.webp 1080w" sizes="(max-width: 860px) 45vw, 271px" alt="Murs d'un couloir - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Murs d'un couloir</h3><p class="pair-desc">Ratissage des murs abîmés, puis peinture.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/t-pair29.jpg" srcset="photos/webp/t-pair29-640.webp 640w, photos/webp/t-pair29-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Salle d'eau : plafond et murs - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/t-pair22.jpg" srcset="photos/webp/t-pair22-640.webp 640w, photos/webp/t-pair22-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Salle d'eau : plafond et murs - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Salle d'eau : plafond et murs</h3><p class="pair-desc">Plafond présentant moisissures et salpêtre : nettoyage et traitement anti-moisissure, puis ratissage du plafond et des murs avant peinture.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/t-pair27.jpg" srcset="photos/webp/t-pair27-640.webp 640w, photos/webp/t-pair27-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Salle d'eau : murs - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/t-pair25.jpg" srcset="photos/webp/t-pair25-640.webp 640w, photos/webp/t-pair25-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Salle d'eau : murs - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Salle d'eau : murs</h3><p class="pair-desc">Ratissage des murs, puis peinture.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/p2-h16.jpg" srcset="photos/webp/p2-h16-640.webp 640w, photos/webp/p2-h16-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 545px" alt="Cuisine : le plafond - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/p2-h18.jpg" srcset="photos/webp/p2-h18-640.webp 640w, photos/webp/p2-h18-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 545px" alt="Cuisine : le plafond - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Cuisine : le plafond</h3><p class="pair-desc">Préparation et ratissage du plafond écaillé, puis peinture blanche.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/p2-h17.jpg" srcset="photos/webp/p2-h17-640.webp 640w, photos/webp/p2-h17-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 545px" alt="Cuisine : plafond très abîmé - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/p2-h19.jpg" srcset="photos/webp/p2-h19-640.webp 640w, photos/webp/p2-h19-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 545px" alt="Cuisine : plafond très abîmé - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Cuisine : plafond très abîmé</h3><p class="pair-desc">Reprise du plafond au ratissage, puis peinture.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/t-chambre-avant-plafond-1.jpg" srcset="photos/webp/t-chambre-avant-plafond-1-640.webp 640w, photos/webp/t-chambre-avant-plafond-1-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Chambre mansardée : le plafond - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/t-chambre-apres-armoire.jpg" srcset="photos/webp/t-chambre-apres-armoire-640.webp 640w, photos/webp/t-chambre-apres-armoire-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Chambre mansardée : le plafond - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Chambre mansardée : le plafond</h3><p class="pair-desc">Plafond très fissuré et très dégradé : pose d'une grille fibrée FibaTape, enduit en deux couches, puis peinture.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/p2-g04.jpg" srcset="photos/webp/p2-g04-640.webp 640w, photos/webp/p2-g04-1280.webp 1050w" sizes="(max-width: 860px) 45vw, 271px" alt="Plafond après dégât des eaux - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/p2-g03.jpg" srcset="photos/webp/p2-g03-640.webp 640w, photos/webp/p2-g03-1280.webp 1050w" sizes="(max-width: 860px) 45vw, 271px" alt="Plafond après dégât des eaux - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Plafond après dégât des eaux</h3><p class="pair-desc">Reprise des zones abîmées du plafond, puis finitions du couloir.</p></article>
     </div>
     <div class="ba-grid">
-      <img src="photos/detapissage-1.jpg" alt="Avant / apres - Ratissage et finitions A, B, C" loading="lazy">
-      <img src="photos/detapissage-3.jpg" alt="Avant / apres - Ratissage et finitions A, B, C" loading="lazy">
-      <img src="photos/detapissage-4.jpg" alt="Avant / apres - Ratissage et finitions A, B, C" loading="lazy">
+      <img decoding="async" src="photos/detapissage-1.jpg" srcset="photos/webp/detapissage-1-640.webp 640w, photos/webp/detapissage-1-1280.webp 1080w" sizes="(max-width: 860px) 90vw, 550px" alt="Avant / apres - Ratissage et finitions A, B, C" loading="lazy">
+      <img decoding="async" src="photos/detapissage-3.jpg" srcset="photos/webp/detapissage-3-640.webp 640w, photos/webp/detapissage-3-1280.webp 1080w" sizes="(max-width: 860px) 90vw, 550px" alt="Avant / apres - Ratissage et finitions A, B, C" loading="lazy">
+      <img decoding="async" src="photos/detapissage-4.jpg" srcset="photos/webp/detapissage-4-640.webp 640w, photos/webp/detapissage-4-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 550px" alt="Avant / apres - Ratissage et finitions A, B, C" loading="lazy">
     </div>
     <h3 class="gal-title">Autres chantiers</h3>
     <div class="gal">
-      <img src="photos/p2-h06.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Ratissage et finitions A, B, C" loading="lazy">
-      <img src="photos/p2-h07.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Ratissage et finitions A, B, C" loading="lazy">
-      <img src="photos/p2-h08.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Ratissage et finitions A, B, C" loading="lazy">
+      <img decoding="async" src="photos/p2-h06.jpg" srcset="photos/webp/p2-h06-640.webp 640w, photos/webp/p2-h06-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Ratissage et finitions A, B, C" loading="lazy">
+      <img decoding="async" src="photos/p2-h07.jpg" srcset="photos/webp/p2-h07-640.webp 640w, photos/webp/p2-h07-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Ratissage et finitions A, B, C" loading="lazy">
+      <img decoding="async" src="photos/p2-h08.jpg" srcset="photos/webp/p2-h08-640.webp 640w, photos/webp/p2-h08-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 365px" alt="Chantier YR Peinture &amp; Rénovation 31 - Ratissage et finitions A, B, C" loading="lazy">
     </div>
   </div>
 </section>
@@ -137,11 +139,11 @@
   <div class="container">
     <div class="center"><h2>Comment se passe votre chantier</h2><span class="bar" style="margin:14px auto 0"></span></div>
     <div class="steps">
-      <div class="num-item"><div class="n">1</div><div><h4>Demande de devis</h4><p>Vous nous décrivez votre projet par téléphone ou avec le formulaire.</p></div></div>
-      <div class="num-item"><div class="n">2</div><div><h4>Rendez-vous sur place</h4><p>Nous venons voir les lieux, puis nous vous remettons un devis écrit et détaillé.</p></div></div>
-      <div class="num-item"><div class="n">3</div><div><h4>Début des travaux</h4><p>Nous protégeons vos sols et votre mobilier, puis nous suivons le planning convenu.</p></div></div>
-      <div class="num-item"><div class="n">4</div><div><h4>Suivi de chantier</h4><p>Yasen suit votre chantier et répond à vos questions tout au long des travaux.</p></div></div>
-      <div class="num-item"><div class="n">5</div><div><h4>Fin des travaux</h4><p>Nous nettoyons le chantier et vous remettons vos pièces prêtes à vivre.</p></div></div>
+      <div class="num-item"><div class="n">1</div><div><h3>Demande de devis</h3><p>Vous nous décrivez votre projet par téléphone ou avec le formulaire.</p></div></div>
+      <div class="num-item"><div class="n">2</div><div><h3>Rendez-vous sur place</h3><p>Nous venons voir les lieux, puis nous vous remettons un devis écrit et détaillé.</p></div></div>
+      <div class="num-item"><div class="n">3</div><div><h3>Début des travaux</h3><p>Nous protégeons vos sols et votre mobilier, puis nous suivons le planning convenu.</p></div></div>
+      <div class="num-item"><div class="n">4</div><div><h3>Suivi de chantier</h3><p>Yasen suit votre chantier et répond à vos questions tout au long des travaux.</p></div></div>
+      <div class="num-item"><div class="n">5</div><div><h3>Fin des travaux</h3><p>Nous nettoyons le chantier et vous remettons vos pièces prêtes à vivre.</p></div></div>
     </div>
   </div>
 </section>
@@ -191,7 +193,7 @@
       <input type="hidden" name="_next" value="https://www.yrpeinture31.com/merci.html">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="Page" value="Ratissage et finitions A, B, C">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas remplir ce champ" aria-hidden="true">
       <div class="row">
         <div class="field"><label for="q-nom">Nom et prénom *</label><input id="q-nom" name="Nom" required autocomplete="name"></div>
         <div class="field"><label for="q-tel">Téléphone *</label><input id="q-tel" name="Téléphone" type="tel" required autocomplete="tel" inputmode="tel" pattern="(?:(?:\+|00)33\s*|0)[1-9](?:[\s.\-]*\d{2}){4}|(?:\+|00)[1-9][\d\s.\-]{7,16}" title="Exemple : 06 12 34 56 78" oninvalid="this.setCustomValidity(this.validity.valueMissing ? 'Veuillez indiquer votre numéro de téléphone.' : 'Veuillez saisir un numéro de téléphone valide, par exemple 06 12 34 56 78.')" oninput="this.setCustomValidity('')"></div>
@@ -274,7 +276,7 @@
     else if (t.tagName === 'A') { m.classList.remove('open'); b.setAttribute('aria-expanded', false); }
   });
 </script>
-<script src="effects.js?v=15" defer></script>
-<script src="devis-form.js?v=3" defer></script>
+<script src="effects.js?v=16" defer></script>
+<script src="devis-form.js?v=4" defer></script>
 </body>
 </html>

@@ -118,7 +118,7 @@ header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rg
 .steps .num-item .n{border-right:0;border-bottom:1px solid var(--pale);padding:0 0 8px;text-align:left;font-size:2.2rem}
 .num-item{display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:start}
 .num-item .n{font-family:Montserrat,sans-serif;font-weight:400;font-size:2.6rem;line-height:1;color:var(--orange);border-right:1px solid var(--pale);padding-right:12px;text-align:right}
-.num-item h4{font-size:1rem;font-weight:600;margin-bottom:4px}
+.num-item h3,.num-item h4{font-size:1rem;font-weight:600;margin-bottom:4px}
 .num-item p{font-size:.95rem;line-height:1.55}
 
 /* Autres prestations */

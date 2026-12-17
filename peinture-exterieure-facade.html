@@ -16,9 +16,11 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="effects.css?v=16">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"></noscript>
+<link rel="preload" as="image" href="photos/webp/facade-piscine-apres-1280.webp" fetchpriority="high">
+<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="effects.css?v=17">
 </head>
 <body>
 
@@ -62,7 +64,7 @@
   </div>
 </header>
 
-<section class="page-hero" style="background-image:linear-gradient(rgba(2,33,77,.72),rgba(2,33,77,.72)),url('photos/facade-piscine-apres.jpg')">
+<section class="page-hero" style="background-image:linear-gradient(rgba(2,33,77,.72),rgba(2,33,77,.72)),url('photos/webp/facade-piscine-apres-1280.webp')">
   <div class="container">
     <p class="crumbs"><a href="index.html">Accueil</a> &rsaquo; Rénovation &rsaquo; Peinture extérieure et façades</p>
     <h1>Peinture extérieure et façades</h1>
@@ -88,9 +90,9 @@
       <p style="margin-top:22px"><a class="btn" href="#devis">Demander un devis</a></p>
     </div>
     <div class="photos">
-      <img class="photo" src="photos/facade-terrasse-apres.jpg" alt="Peinture extérieure et façades - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
-      <img class="thumb" src="photos/facade-pendant.jpg" alt="Peinture extérieure et façades - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
-      <img class="thumb" src="photos/hero-maison-blanche.jpg" alt="Peinture extérieure et façades - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="photo" src="photos/facade-terrasse-apres.jpg" srcset="photos/webp/facade-terrasse-apres-640.webp 640w, photos/webp/facade-terrasse-apres-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 481px" alt="Peinture extérieure et façades - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="thumb" src="photos/facade-pendant.jpg" srcset="photos/webp/facade-pendant-640.webp 640w, photos/webp/facade-pendant-1280.webp 1280w" sizes="(max-width: 860px) 44vw, 234px" alt="Peinture extérieure et façades - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
+      <img decoding="async" class="thumb" src="photos/hero-maison-blanche.jpg" srcset="photos/webp/hero-maison-blanche-640.webp 640w, photos/webp/hero-maison-blanche-1280.webp 1280w" sizes="(max-width: 860px) 44vw, 234px" alt="Peinture extérieure et façades - realisation YR Peinture &amp; Rénovation 31" loading="lazy">
     </div>
   </div>
 </section>
@@ -113,52 +115,52 @@
   <div class="container">
     <div class="center"><h2>Nos chantiers</h2><span class="bar" style="margin:14px auto 0"></span></div>
     <div class="pairs">
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/facade-arriere-apres.jpg" alt="Façade arrière - apres" loading="lazy"><img class="cmp-before" src="photos/facade-arriere-avant.jpg" alt="Façade arrière - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Façade arrière</h3><p class="pair-desc">Remise à neuf d'une façade beige, repeinte en blanc.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/facade-piscine-apres.jpg" alt="Façade côté piscine - apres" loading="lazy"><img class="cmp-before" src="photos/facade-piscine-avant.jpg" alt="Façade côté piscine - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Façade côté piscine</h3><p class="pair-desc">Façade beige côté piscine, préparée puis repeinte en blanc.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/p2-c2.jpg" alt="Maison à l'olivier - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/p2-c3.jpg" alt="Maison à l'olivier - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Maison à l'olivier</h3><p class="pair-desc">Façades repeintes en blanc, côté arrière et côté entrée.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/p2-a2.jpg" alt="Maison : façade ton pierre - apres" loading="lazy"><img class="cmp-before" src="photos/p2-a1.jpg" alt="Maison : façade ton pierre - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Maison : façade ton pierre</h3><p class="pair-desc">Remise à neuf d'une façade ton pierre vieillie et jaunie, repeinte en blanc.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/p2-g19.jpg" alt="Terrasse couverte - apres" loading="lazy"><img class="cmp-before" src="photos/p2-g18.jpg" alt="Terrasse couverte - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Terrasse couverte</h3><p class="pair-desc">Plafond en lambris vernis repeint en blanc.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/t-pair932.jpg" alt="Portail en fer - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/portail.jpg" alt="Portail en fer - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Portail en fer</h3><p class="pair-desc">Préparation du fer rouillé, puis peinture grise.</p></article>
-      <article class="pair"><div class="pair-imgs"><div class="shot"><img src="photos/p2-f07-avant.jpg" alt="Rénovation de volets en bois - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img src="photos/p2-f07-apres.jpg" alt="Rénovation de volets en bois - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Rénovation de volets en bois</h3><p class="pair-desc">Un volet en bois dégradé et en mauvais état, transformé en volet d'une belle couleur rouge bordeaux.</p></article>
-      <article class="pair"><div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/p8-mur-apres.jpg" alt="Mur de clôture : repeint en blanc - apres" loading="lazy"><img class="cmp-before" src="photos/p8-mur-avant.jpg" alt="Mur de clôture : repeint en blanc - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Mur de clôture : repeint en blanc</h3><p class="pair-desc">Mur de clôture repeint en blanc.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/facade-arriere-apres.jpg" srcset="photos/webp/facade-arriere-apres-640.webp 640w, photos/webp/facade-arriere-apres-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Façade arrière - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/facade-arriere-avant.jpg" srcset="photos/webp/facade-arriere-avant-640.webp 640w, photos/webp/facade-arriere-avant-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Façade arrière - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Façade arrière</h3><p class="pair-desc">Remise à neuf d'une façade beige, repeinte en blanc.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/facade-piscine-apres.jpg" srcset="photos/webp/facade-piscine-apres-640.webp 640w, photos/webp/facade-piscine-apres-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Façade côté piscine - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/facade-piscine-avant.jpg" srcset="photos/webp/facade-piscine-avant-640.webp 640w, photos/webp/facade-piscine-avant-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Façade côté piscine - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Façade côté piscine</h3><p class="pair-desc">Façade beige côté piscine, préparée puis repeinte en blanc.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/p2-c2.jpg" srcset="photos/webp/p2-c2-640.webp 640w, photos/webp/p2-c2-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Maison à l'olivier - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/p2-c3.jpg" srcset="photos/webp/p2-c3-640.webp 640w, photos/webp/p2-c3-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Maison à l'olivier - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Maison à l'olivier</h3><p class="pair-desc">Façades repeintes en blanc, côté arrière et côté entrée.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/p2-a2.jpg" srcset="photos/webp/p2-a2-640.webp 640w, photos/webp/p2-a2-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Maison : façade ton pierre - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/p2-a1.jpg" srcset="photos/webp/p2-a1-640.webp 640w, photos/webp/p2-a1-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Maison : façade ton pierre - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Maison : façade ton pierre</h3><p class="pair-desc">Remise à neuf d'une façade ton pierre vieillie et jaunie, repeinte en blanc.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/p2-g19.jpg" srcset="photos/webp/p2-g19-640.webp 640w, photos/webp/p2-g19-1280.webp 866w" sizes="(max-width: 860px) 90vw, 545px" alt="Terrasse couverte - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/p2-g18.jpg" srcset="photos/webp/p2-g18-640.webp 640w, photos/webp/p2-g18-1280.webp 866w" sizes="(max-width: 860px) 90vw, 545px" alt="Terrasse couverte - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Terrasse couverte</h3><p class="pair-desc">Plafond en lambris vernis repeint en blanc.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/t-pair932.jpg" srcset="photos/webp/t-pair932-640.webp 640w, photos/webp/t-pair932-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 271px" alt="Portail en fer - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/portail.jpg" srcset="photos/webp/portail-640.webp 640w, photos/webp/portail-1280.webp 810w" sizes="(max-width: 860px) 45vw, 271px" alt="Portail en fer - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Portail en fer</h3><p class="pair-desc">Préparation du fer rouillé, puis peinture grise.</p></article>
+      <article class="pair"><div class="pair-imgs"><div class="shot"><img decoding="async" src="photos/p2-f07-avant.jpg" srcset="photos/webp/p2-f07-avant-640.webp 640w, photos/webp/p2-f07-avant-1280.webp 800w" sizes="(max-width: 860px) 45vw, 271px" alt="Rénovation de volets en bois - avant" loading="lazy"><em>Avant</em></div><div class="shot"><img decoding="async" src="photos/p2-f07-apres.jpg" srcset="photos/webp/p2-f07-apres-640.webp 640w, photos/webp/p2-f07-apres-1280.webp 800w" sizes="(max-width: 860px) 45vw, 271px" alt="Rénovation de volets en bois - apres" loading="lazy"><em>Apr&egrave;s</em></div></div><h3>Rénovation de volets en bois</h3><p class="pair-desc">Un volet en bois dégradé et en mauvais état, transformé en volet d'une belle couleur rouge bordeaux.</p></article>
+      <article class="pair"><div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/p8-mur-apres.jpg" srcset="photos/webp/p8-mur-apres-640.webp 640w, photos/webp/p8-mur-apres-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Mur de clôture : repeint en blanc - apres" loading="lazy"><img decoding="async" class="cmp-before" src="photos/p8-mur-avant.jpg" srcset="photos/webp/p8-mur-avant-640.webp 640w, photos/webp/p8-mur-avant-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 545px" alt="Mur de clôture : repeint en blanc - avant" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Apr&egrave;s</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et apr&egrave;s"></div><h3>Mur de clôture : repeint en blanc</h3><p class="pair-desc">Mur de clôture repeint en blanc.</p></article>
     </div>
     <div class="ba-grid one">
-      <img src="photos/facade-terrasse-pergola.jpg" alt="Avant / apres - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/facade-terrasse-pergola.jpg" srcset="photos/webp/facade-terrasse-pergola-640.webp 640w, photos/webp/facade-terrasse-pergola-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 640px" alt="Avant / apres - Peinture extérieure et façades" loading="lazy">
     </div>
     <h3 class="gal-title">Autres chantiers</h3>
     <div class="gal four">
-      <img src="photos/t-facade_1131.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1134.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1133.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1123.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1122.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1135.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1136.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p7-fa-4.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-facade_1142.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-facade_1151.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1140.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1144.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1148.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1139.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p7-fa-2.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1152.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p3-fa-1138.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p7-fa-1.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p7-fa-6.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p7-fa-8.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p7-fa-5.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p7-fa-7.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p7-fa-3.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/p2-c1.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-facade_1168.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-facade_1172.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-volets-portes-portails_0937.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-volets-portes-portails_1089.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-volets-portes-portails_1129.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-volets-portes-portails_0933.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-terrasse-bois_0806.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
-      <img src="photos/t-terrasse-bois_0816.jpg" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-facade_1131.jpg" srcset="photos/webp/t-facade_1131-640.webp 640w, photos/webp/t-facade_1131-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1134.jpg" srcset="photos/webp/p3-fa-1134-640.webp 640w, photos/webp/p3-fa-1134-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1133.jpg" srcset="photos/webp/p3-fa-1133-640.webp 640w, photos/webp/p3-fa-1133-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1123.jpg" srcset="photos/webp/p3-fa-1123-640.webp 640w, photos/webp/p3-fa-1123-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1122.jpg" srcset="photos/webp/p3-fa-1122-640.webp 640w, photos/webp/p3-fa-1122-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1135.jpg" srcset="photos/webp/p3-fa-1135-640.webp 640w, photos/webp/p3-fa-1135-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1136.jpg" srcset="photos/webp/p3-fa-1136-640.webp 640w, photos/webp/p3-fa-1136-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p7-fa-4.jpg" srcset="photos/webp/p7-fa-4-640.webp 640w, photos/webp/p7-fa-4-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-facade_1142.jpg" srcset="photos/webp/t-facade_1142-640.webp 640w, photos/webp/t-facade_1142-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-facade_1151.jpg" srcset="photos/webp/t-facade_1151-640.webp 640w, photos/webp/t-facade_1151-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1140.jpg" srcset="photos/webp/p3-fa-1140-640.webp 640w, photos/webp/p3-fa-1140-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1144.jpg" srcset="photos/webp/p3-fa-1144-640.webp 640w, photos/webp/p3-fa-1144-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1148.jpg" srcset="photos/webp/p3-fa-1148-640.webp 640w, photos/webp/p3-fa-1148-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1139.jpg" srcset="photos/webp/p3-fa-1139-640.webp 640w, photos/webp/p3-fa-1139-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p7-fa-2.jpg" srcset="photos/webp/p7-fa-2-640.webp 640w, photos/webp/p7-fa-2-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1152.jpg" srcset="photos/webp/p3-fa-1152-640.webp 640w, photos/webp/p3-fa-1152-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p3-fa-1138.jpg" srcset="photos/webp/p3-fa-1138-640.webp 640w, photos/webp/p3-fa-1138-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p7-fa-1.jpg" srcset="photos/webp/p7-fa-1-640.webp 640w, photos/webp/p7-fa-1-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p7-fa-6.jpg" srcset="photos/webp/p7-fa-6-640.webp 640w, photos/webp/p7-fa-6-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p7-fa-8.jpg" srcset="photos/webp/p7-fa-8-640.webp 640w, photos/webp/p7-fa-8-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p7-fa-5.jpg" srcset="photos/webp/p7-fa-5-640.webp 640w, photos/webp/p7-fa-5-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p7-fa-7.jpg" srcset="photos/webp/p7-fa-7-640.webp 640w, photos/webp/p7-fa-7-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p7-fa-3.jpg" srcset="photos/webp/p7-fa-3-640.webp 640w, photos/webp/p7-fa-3-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/p2-c1.jpg" srcset="photos/webp/p2-c1-640.webp 640w, photos/webp/p2-c1-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-facade_1168.jpg" srcset="photos/webp/t-facade_1168-640.webp 640w, photos/webp/t-facade_1168-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-facade_1172.jpg" srcset="photos/webp/t-facade_1172-640.webp 640w, photos/webp/t-facade_1172-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-volets-portes-portails_0937.jpg" srcset="photos/webp/t-volets-portes-portails_0937-640.webp 640w, photos/webp/t-volets-portes-portails_0937-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-volets-portes-portails_1089.jpg" srcset="photos/webp/t-volets-portes-portails_1089-640.webp 640w, photos/webp/t-volets-portes-portails_1089-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-volets-portes-portails_1129.jpg" srcset="photos/webp/t-volets-portes-portails_1129-640.webp 640w, photos/webp/t-volets-portes-portails_1129-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-volets-portes-portails_0933.jpg" srcset="photos/webp/t-volets-portes-portails_0933-640.webp 640w, photos/webp/t-volets-portes-portails_0933-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-terrasse-bois_0806.jpg" srcset="photos/webp/t-terrasse-bois_0806-640.webp 640w, photos/webp/t-terrasse-bois_0806-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
+      <img decoding="async" src="photos/t-terrasse-bois_0816.jpg" srcset="photos/webp/t-terrasse-bois_0816-640.webp 640w, photos/webp/t-terrasse-bois_0816-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 271px" alt="Chantier YR Peinture &amp; Rénovation 31 - Peinture extérieure et façades" loading="lazy">
     </div>
   </div>
 </section>
@@ -168,11 +170,11 @@
   <div class="container">
     <div class="center"><h2>Comment se passe votre chantier</h2><span class="bar" style="margin:14px auto 0"></span></div>
     <div class="steps">
-      <div class="num-item"><div class="n">1</div><div><h4>Demande de devis</h4><p>Vous nous décrivez votre projet par téléphone ou avec le formulaire.</p></div></div>
-      <div class="num-item"><div class="n">2</div><div><h4>Rendez-vous sur place</h4><p>Nous venons voir les lieux, puis nous vous remettons un devis écrit et détaillé.</p></div></div>
-      <div class="num-item"><div class="n">3</div><div><h4>Début des travaux</h4><p>Nous protégeons vos sols et votre mobilier, puis nous suivons le planning convenu.</p></div></div>
-      <div class="num-item"><div class="n">4</div><div><h4>Suivi de chantier</h4><p>Yasen suit votre chantier et répond à vos questions tout au long des travaux.</p></div></div>
-      <div class="num-item"><div class="n">5</div><div><h4>Fin des travaux</h4><p>Nous nettoyons le chantier et vous remettons vos pièces prêtes à vivre.</p></div></div>
+      <div class="num-item"><div class="n">1</div><div><h3>Demande de devis</h3><p>Vous nous décrivez votre projet par téléphone ou avec le formulaire.</p></div></div>
+      <div class="num-item"><div class="n">2</div><div><h3>Rendez-vous sur place</h3><p>Nous venons voir les lieux, puis nous vous remettons un devis écrit et détaillé.</p></div></div>
+      <div class="num-item"><div class="n">3</div><div><h3>Début des travaux</h3><p>Nous protégeons vos sols et votre mobilier, puis nous suivons le planning convenu.</p></div></div>
+      <div class="num-item"><div class="n">4</div><div><h3>Suivi de chantier</h3><p>Yasen suit votre chantier et répond à vos questions tout au long des travaux.</p></div></div>
+      <div class="num-item"><div class="n">5</div><div><h3>Fin des travaux</h3><p>Nous nettoyons le chantier et vous remettons vos pièces prêtes à vivre.</p></div></div>
     </div>
   </div>
 </section>
@@ -222,7 +224,7 @@
       <input type="hidden" name="_next" value="https://www.yrpeinture31.com/merci.html">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="Page" value="Peinture extérieure et façades">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas remplir ce champ" aria-hidden="true">
       <div class="row">
         <div class="field"><label for="q-nom">Nom et prénom *</label><input id="q-nom" name="Nom" required autocomplete="name"></div>
         <div class="field"><label for="q-tel">Téléphone *</label><input id="q-tel" name="Téléphone" type="tel" required autocomplete="tel" inputmode="tel" pattern="(?:(?:\+|00)33\s*|0)[1-9](?:[\s.\-]*\d{2}){4}|(?:\+|00)[1-9][\d\s.\-]{7,16}" title="Exemple : 06 12 34 56 78" oninvalid="this.setCustomValidity(this.validity.valueMissing ? 'Veuillez indiquer votre numéro de téléphone.' : 'Veuillez saisir un numéro de téléphone valide, par exemple 06 12 34 56 78.')" oninput="this.setCustomValidity('')"></div>
@@ -305,7 +307,7 @@
     else if (t.tagName === 'A') { m.classList.remove('open'); b.setAttribute('aria-expanded', false); }
   });
 </script>
-<script src="effects.js?v=15" defer></script>
-<script src="devis-form.js?v=3" defer></script>
+<script src="effects.js?v=16" defer></script>
+<script src="devis-form.js?v=4" defer></script>
 </body>
 </html>

@@ -52,7 +52,8 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"></noscript>
 <style>
   :root{
     --navy:#02214D;
@@ -96,7 +97,7 @@
   .burger span{display:block;width:26px;height:3px;background:var(--navy);margin:5px 0;border-radius:2px}
 
   /* Grande photo d'accueil avec carte bleue */
-  .hero{position:relative;padding:0;min-height:min(82vh,720px);background:url("photos/hero.jpg") center/cover no-repeat;display:flex;align-items:flex-end}
+  .hero{position:relative;padding:0;min-height:min(82vh,720px);background:url("photos/webp/hero-1280.webp") center/cover no-repeat;display:flex;align-items:flex-end}
   .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,33,77,0) 45%,rgba(2,33,77,.35))}
   .hero .container{position:relative;display:flex;justify-content:flex-end;padding-bottom:48px;padding-top:120px}
   .hero-card{background:rgba(2,33,77,.92);color:#fff;border-radius:var(--radius);padding:34px 34px 30px;max-width:460px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
@@ -154,7 +155,7 @@
   .num-list{display:grid;gap:22px;margin-top:26px}
   .num-item{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start}
   .num-item .n{font-family:Montserrat,sans-serif;font-weight:400;font-size:2.8rem;line-height:1;color:var(--orange);border-right:1px solid var(--pale);padding-right:14px;text-align:right}
-  .num-item h4{font-size:1.05rem;font-weight:600;margin-bottom:4px}
+  .num-item h3,.num-item h4{font-size:1.05rem;font-weight:600;margin-bottom:4px}
   .num-item p{font-size:.97rem;line-height:1.6}
   .proc{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:34px}
   .proc .num-item{grid-template-columns:1fr;gap:8px}
@@ -244,7 +245,7 @@
     .split{gap:32px}
     .photo{aspect-ratio:4/3;border-radius:24px 90px 24px 24px}
     .photo.alt{border-radius:90px 24px 24px 24px}
-    .hero{min-height:0;display:block;padding-top:300px;background:var(--navy) url("photos/hero.jpg") center top/100% 300px no-repeat}
+    .hero{min-height:0;display:block;padding-top:300px;background:var(--navy) url("photos/webp/hero-1280.webp") center top/100% 300px no-repeat}
     .hero::before{display:none}
     .hero .container{display:block;padding:0}
     .hero-card{max-width:none;border-radius:0;box-shadow:none;padding:30px 20px 34px}
@@ -299,7 +300,8 @@
   .cmp-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
   .cmp-range:focus-visible~.cmp-line i{outline:3px solid #02214D}
 </style>
-<link rel="stylesheet" href="effects.css?v=16">
+<link rel="preload" as="image" href="photos/webp/hero-1280.webp" fetchpriority="high">
+<link rel="stylesheet" href="effects.css?v=17">
 </head>
 <body id="accueil">
 
@@ -369,7 +371,7 @@
       <p>Vous avez un projet ? Décrivez-le avec le formulaire en bas de page, ou appelez le <a href="tel:+33647978146">06 47 97 81 46</a>.</p>
       <p style="margin-top:6px"><a class="btn" href="#contact">Demander un devis</a></p>
     </div>
-    <img class="photo" src="photos/intro-bleu-marine.jpg" alt="Pièce peinte en bleu marine avec parquet restauré" loading="lazy">
+    <img decoding="async" class="photo" src="photos/intro-bleu-marine.jpg" srcset="photos/webp/intro-bleu-marine-640.webp 640w, photos/webp/intro-bleu-marine-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 532px" alt="Pièce peinte en bleu marine avec parquet restauré" loading="lazy">
   </div>
 </section>
 
@@ -393,8 +395,8 @@
     <div class="pairs">
       <article class="pair">
         <div class="pair-imgs">
-          <div class="shot"><img src="photos/avant1.jpg" alt="Appartement avant les travaux : cloisons en placo" loading="lazy"><em>Avant</em></div>
-          <div class="shot"><img src="photos/apres1.jpg" alt="Appartement après les travaux : peinture et parquet" loading="lazy"><em>Après</em></div>
+          <div class="shot"><img decoding="async" src="photos/avant1.jpg" srcset="photos/webp/avant1-640.webp 640w, photos/webp/avant1-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 269px" alt="Appartement avant les travaux : cloisons en placo" loading="lazy"><em>Avant</em></div>
+          <div class="shot"><img decoding="async" src="photos/apres1.jpg" srcset="photos/webp/apres1-640.webp 640w, photos/webp/apres1-1280.webp 1280w" sizes="(max-width: 860px) 45vw, 269px" alt="Appartement après les travaux : peinture et parquet" loading="lazy"><em>Après</em></div>
         </div>
         <h3>Aménagement d'un appartement</h3>
         <p class="pair-desc">Création d'une cuisine : placo, ratissage des murs et plafonds, peinture de finition, parquet stratifié.</p>
@@ -402,21 +404,21 @@
       </article>
       <article class="pair">
         <div class="pair-imgs">
-          <div class="shot"><img src="photos/p5-ga-g16.jpg" alt="Garage en travaux : pose du faux plafond en plaques de plâtre" loading="lazy"><em>Pendant</em></div>
-          <div class="shot"><img src="photos/p5-ga-g17.jpg" alt="Garage aménagé : cloison, carrelage et plafond avec spots" loading="lazy"><em>Après</em></div>
+          <div class="shot"><img decoding="async" src="photos/p5-ga-g16.jpg" srcset="photos/webp/p5-ga-g16-640.webp 640w, photos/webp/p5-ga-g16-1280.webp 1050w" sizes="(max-width: 860px) 45vw, 269px" alt="Garage en travaux : pose du faux plafond en plaques de plâtre" loading="lazy"><em>Pendant</em></div>
+          <div class="shot"><img decoding="async" src="photos/p5-ga-g17.jpg" srcset="photos/webp/p5-ga-g17-640.webp 640w, photos/webp/p5-ga-g17-1280.webp 1050w" sizes="(max-width: 860px) 45vw, 269px" alt="Garage aménagé : cloison, carrelage et plafond avec spots" loading="lazy"><em>Après</em></div>
         </div>
         <h3>Garage transformé en cellier</h3>
         <p class="pair-desc">Cloison, faux plafond, électricité, plomberie, carrelage, porte, peinture.</p>
         <a class="btn lien" href="#contact">Un projet similaire ?</a>
       </article>
       <article class="pair wide">
-        <div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/facade-arriere-apres.jpg" alt="Façade arrière d'une maison à Frouzins après ravalement" loading="lazy"><img class="cmp-before" src="photos/facade-arriere-avant.jpg" alt="Façade arrière d'une maison à Frouzins avant ravalement" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Après</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et après"></div>
+        <div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/facade-arriere-apres.jpg" srcset="photos/webp/facade-arriere-apres-640.webp 640w, photos/webp/facade-arriere-apres-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 1120px" alt="Façade arrière d'une maison à Frouzins après ravalement" loading="lazy"><img decoding="async" class="cmp-before" src="photos/facade-arriere-avant.jpg" srcset="photos/webp/facade-arriere-avant-640.webp 640w, photos/webp/facade-arriere-avant-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 1120px" alt="Façade arrière d'une maison à Frouzins avant ravalement" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Après</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et après"></div>
         <h3>Ravalement d'une maison à Frouzins</h3>
         <p class="pair-desc">Remise à neuf d'une façade beige, repeinte en blanc.</p>
         <a class="btn lien" href="peinture-exterieure-facade.html">Voir le chantier</a>
       </article>
       <article class="pair wide">
-        <div class="cmp" style="--pos:50%"><img class="cmp-after" src="photos/p2-a2.jpg" alt="Maison à Frouzins après ravalement : façade blanche" loading="lazy"><img class="cmp-before" src="photos/p2-a1.jpg" alt="Maison à Frouzins avant ravalement : façade ton pierre jaunie" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Après</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et après"></div>
+        <div class="cmp" style="--pos:50%"><img decoding="async" class="cmp-after" src="photos/p2-a2.jpg" srcset="photos/webp/p2-a2-640.webp 640w, photos/webp/p2-a2-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 1120px" alt="Maison à Frouzins après ravalement : façade blanche" loading="lazy"><img decoding="async" class="cmp-before" src="photos/p2-a1.jpg" srcset="photos/webp/p2-a1-640.webp 640w, photos/webp/p2-a1-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 1120px" alt="Maison à Frouzins avant ravalement : façade ton pierre jaunie" loading="lazy"><em class="cmp-l">Avant</em><em class="cmp-r">Après</em><span class="cmp-line"><i></i></span><input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et après"></div>
         <h3>Ravalement d'une deuxième maison à Frouzins</h3>
         <p class="pair-desc">Remise à neuf d'une façade ton pierre vieillie et jaunie, repeinte en blanc.</p>
         <a class="btn lien" href="peinture-exterieure-facade.html">Voir le chantier</a>
@@ -432,11 +434,11 @@
       <h2>Comment se passe votre chantier</h2><span class="bar"></span>
     </div>
     <div class="proc">
-      <div class="num-item"><div class="n">1</div><div><h4>Demande de devis</h4><p>Vous nous décrivez votre projet par téléphone ou avec le formulaire.</p></div></div>
-      <div class="num-item"><div class="n">2</div><div><h4>Rendez-vous sur place</h4><p>Nous venons voir les lieux, puis nous vous remettons un devis écrit et détaillé.</p></div></div>
-      <div class="num-item"><div class="n">3</div><div><h4>Début des travaux</h4><p>Nous protégeons vos sols et votre mobilier, puis nous suivons le planning convenu.</p></div></div>
-      <div class="num-item"><div class="n">4</div><div><h4>Suivi de chantier</h4><p>Yasen suit votre chantier et répond à vos questions tout au long des travaux.</p></div></div>
-      <div class="num-item"><div class="n">5</div><div><h4>Fin des travaux</h4><p>Nous nettoyons le chantier et vous remettons vos pièces prêtes à vivre.</p></div></div>
+      <div class="num-item"><div class="n">1</div><div><h3>Demande de devis</h3><p>Vous nous décrivez votre projet par téléphone ou avec le formulaire.</p></div></div>
+      <div class="num-item"><div class="n">2</div><div><h3>Rendez-vous sur place</h3><p>Nous venons voir les lieux, puis nous vous remettons un devis écrit et détaillé.</p></div></div>
+      <div class="num-item"><div class="n">3</div><div><h3>Début des travaux</h3><p>Nous protégeons vos sols et votre mobilier, puis nous suivons le planning convenu.</p></div></div>
+      <div class="num-item"><div class="n">4</div><div><h3>Suivi de chantier</h3><p>Yasen suit votre chantier et répond à vos questions tout au long des travaux.</p></div></div>
+      <div class="num-item"><div class="n">5</div><div><h3>Fin des travaux</h3><p>Nous nettoyons le chantier et vous remettons vos pièces prêtes à vivre.</p></div></div>
     </div>
   </div>
 </section>
@@ -449,7 +451,7 @@
     </div>
     <div class="svc">
       <article class="svc-card">
-        <img src="photos/esc1.jpg" alt="Hall d'immeuble repeint : bas de mur bleu et boiseries" loading="lazy" style="object-position:center 40%">
+        <img decoding="async" src="photos/esc1.jpg" srcset="photos/webp/esc1-640.webp 640w, photos/webp/esc1-1280.webp 1080w" sizes="(max-width: 860px) 90vw, 264px" alt="Hall d'immeuble repeint : bas de mur bleu et boiseries" loading="lazy" style="object-position:center 40%">
         <div class="svc-body">
           <h3>Peinture intérieure et extérieure</h3>
           <ul>
@@ -462,7 +464,7 @@
         </div>
       </article>
       <article class="svc-card">
-        <img src="photos/cam1.jpg" alt="Pose d'un faux plafond en plaques de plâtre" loading="lazy" style="object-position:center 30%">
+        <img decoding="async" src="photos/cam1.jpg" srcset="photos/webp/cam1-640.webp 640w, photos/webp/cam1-1280.webp 1086w" sizes="(max-width: 860px) 90vw, 264px" alt="Pose d'un faux plafond en plaques de plâtre" loading="lazy" style="object-position:center 30%">
         <div class="svc-body">
           <h3>Plâtrerie, placo et ratissage</h3>
           <ul>
@@ -475,7 +477,7 @@
         </div>
       </article>
       <article class="svc-card">
-        <img src="photos/cam3.jpg" alt="Carrelage grand format dans une pièce rénovée" loading="lazy">
+        <img decoding="async" src="photos/cam3.jpg" srcset="photos/webp/cam3-640.webp 640w, photos/webp/cam3-1280.webp 1086w" sizes="(max-width: 860px) 90vw, 264px" alt="Carrelage grand format dans une pièce rénovée" loading="lazy">
         <div class="svc-body">
           <h3>Revêtements de sol</h3>
           <ul>
@@ -487,7 +489,7 @@
         </div>
       </article>
       <article class="svc-card">
-        <img src="photos/salledebain.jpg" alt="Salle de bain rénovée" loading="lazy">
+        <img decoding="async" src="photos/salledebain.jpg" srcset="photos/webp/salledebain-640.webp 640w, photos/webp/salledebain-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 264px" alt="Salle de bain rénovée" loading="lazy">
         <div class="svc-body">
           <h3>Salles de bain et petits travaux</h3>
           <ul>
@@ -524,57 +526,57 @@
       <button class="car-btn car-prev" type="button" aria-label="Avis précédent"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
       <div class="car-track">
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
           <p>« Très content du travail de YR Peinture et Rénovation 31 à Frouzins. Yasen a décollé le papier peint de notre salon, fait l'enduit sur les murs et le plafond, puis la peinture. Le rendu est super, très propre. On était tellement contents qu'on lui a fait refaire une chambre ensuite. Prix bien moins cher que les autres devis. Un artisan sérieux, soigneux et professionnel, avec un excellent rapport qualité-prix. Nous le recommandons sans hésiter. »</p>
           <p class="rev-who">Anton A. · Frouzins · décembre 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
           <p>« Déjà 2 chantiers pour notre habitation. Le travail est irréprochable, fait avec beaucoup de soin et de minutie. Artisan de toute confiance. Je recommande +++ »</p>
           <p class="rev-who">Sophie F. · Beaumont-sur-Lèze · décembre 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
           <p>« Intervention rapide et soignée. Respect des délais. »</p>
           <p class="rev-who">Laurent F. · décembre 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
           <p>« Travail en peinture soigné. Très bon professionnel. Sera appelé en priorité pour d'autres travaux. »</p>
           <p class="rev-who">Christine B. · décembre 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
           <p>« Yasen a réalisé des travaux de peinture sur des boiseries extérieures sur notre maison et nous sommes très contents de son travail. Il est de contact agréable, nous referons appel à lui pour de futurs travaux. »</p>
           <p class="rev-who">Jacqueline et Daniel R. · novembre 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">AlloVoisins</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">AlloVoisins</span></div>
           <p>« Yasen est intervenu chez nous pour refaire la peinture des murs, des plafonds et des portes de plusieurs pièces, ainsi que la réfection des murs et du plafond de la salle de bain qui étaient abîmés, et le portail extérieur. Nous sommes très satisfaits du résultat. Travail soigné, sérieux et très propre. Yasen est de plus réactif, de bon conseil et fort sympathique. Nous recommandons vivement. »</p>
           <p class="rev-who">Honora · juin 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
           <p>« Yassen s'est occupé de la remise en état d'une partie de ma maison suite à un important dégât des eaux. Il est très méticuleux, consciencieux, de bons conseils et très sympathique. Je le recommande vivement. »</p>
           <p class="rev-who">Michelle G. · décembre 2025</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">AlloVoisins</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">AlloVoisins</span></div>
           <p>« Nous avons fait appel à Yasen pour repeindre notre salon et notre entrée, avec notamment la réfection des joints de placo sur les murs et le plafond. Le travail est extrêmement propre et soigné. C'est un Monsieur sérieux, disponible et vraiment à l'écoute. Il a su nous prodiguer de précieux conseils professionnels tout en respectant et en s'adaptant à nos goûts. Une prestation de qualité que je recommande sans hésiter. »</p>
           <p class="rev-who">Jouhan S. · mai 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">AlloVoisins</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">AlloVoisins</span></div>
           <p>« Très satisfait de l'intervention de Yasen. Travail impeccable, finitions soignées et chantier propre. […] Je recommande sans hésitation ! »</p>
           <p class="rev-who">Antonio D. · juin 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">Google</span></div>
           <p>« A réalisé rénovation peinture intérieure et façade extérieure. Travail pro et soigné. […] Bon rapport qualité prix. »</p>
           <p class="rev-who">L. A. · novembre 2026</p>
         </article>
         <article class="review">
-          <div class="rev-top"><span class="stars" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">AlloVoisins</span></div>
+          <div class="rev-top"><span class="stars" role="img" style="--r:5" aria-label="5 sur 5"></span><span class="rev-from">AlloVoisins</span></div>
           <p>« Personne sérieuse, devis précis et rendu très rapidement, inspire confiance. »</p>
           <p class="rev-who">Nathalie N. · juin 2026</p>
         </article>
@@ -588,7 +590,7 @@
 
 <section>
   <div class="container split">
-    <img class="photo alt" src="photos/corps.jpg" alt="Cuisine ouverte rénovée" loading="lazy">
+    <img decoding="async" class="photo alt" src="photos/corps.jpg" srcset="photos/webp/corps-640.webp 640w, photos/webp/corps-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 532px" alt="Cuisine ouverte rénovée" loading="lazy">
     <div>
       <h2>Rénovation complète de logement</h2>
       <span class="bar" style="margin:16px 0 8px"></span>
@@ -657,9 +659,9 @@
       <p class="lead">Quelques conseils pour bien préparer vos travaux.</p>
     </div>
     <div class="blog-cards">
-      <article class="blog-card"><a href="conseils.html#finitions-ratissage"><img src="photos/p2-h16.jpg" alt="Murs ratissés avant peinture" loading="lazy"></a><div class="blog-body"><span class="blog-tag">Ratissage</span><h3>Finitions A, B ou C : quel niveau de ratissage choisir ?</h3><p>Le bon niveau de finition dépend de la pièce et de la peinture choisie.</p><a class="more" href="conseils.html#finitions-ratissage">Lire l'article &rarr;</a></div></article>
-      <article class="blog-card"><a href="conseils.html#toiture"><img src="photos/toit-847.jpg" alt="Toiture nettoyée et traitée" loading="lazy"></a><div class="blog-body"><span class="blog-tag">Toiture</span><h3>Toiture : nettoyer et traiter pour la protéger</h3><p>Un nettoyage suivi d'un traitement redonne un aspect propre à votre toit et le protège.</p><a class="more" href="conseils.html#toiture">Lire l'article &rarr;</a></div></article>
-      <article class="blog-card"><a href="conseils.html#preparation-peinture"><img src="photos/t-chambre-avant-plafond-1.jpg" alt="Plafond fissuré avant préparation" loading="lazy"></a><div class="blog-body"><span class="blog-tag">Peinture</span><h3>Peinture : pourquoi la préparation compte autant que la peinture</h3><p>Une belle peinture commence par un support bien préparé.</p><a class="more" href="conseils.html#preparation-peinture">Lire l'article &rarr;</a></div></article>
+      <article class="blog-card"><a href="conseils.html#finitions-ratissage"><img decoding="async" src="photos/p2-h16.jpg" srcset="photos/webp/p2-h16-640.webp 640w, photos/webp/p2-h16-1280.webp 1050w" sizes="(max-width: 860px) 90vw, 356px" alt="Murs ratissés avant peinture" loading="lazy"></a><div class="blog-body"><span class="blog-tag">Ratissage</span><h3>Finitions A, B ou C : quel niveau de ratissage choisir ?</h3><p>Le bon niveau de finition dépend de la pièce et de la peinture choisie.</p><a class="more" href="conseils.html#finitions-ratissage">Lire l'article &rarr;</a></div></article>
+      <article class="blog-card"><a href="conseils.html#toiture"><img decoding="async" src="photos/toit-847.jpg" srcset="photos/webp/toit-847-640.webp 640w, photos/webp/toit-847-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 356px" alt="Toiture nettoyée et traitée" loading="lazy"></a><div class="blog-body"><span class="blog-tag">Toiture</span><h3>Toiture : nettoyer et traiter pour la protéger</h3><p>Un nettoyage suivi d'un traitement redonne un aspect propre à votre toit et le protège.</p><a class="more" href="conseils.html#toiture">Lire l'article &rarr;</a></div></article>
+      <article class="blog-card"><a href="conseils.html#preparation-peinture"><img decoding="async" src="photos/t-chambre-avant-plafond-1.jpg" srcset="photos/webp/t-chambre-avant-plafond-1-640.webp 640w, photos/webp/t-chambre-avant-plafond-1-1280.webp 1280w" sizes="(max-width: 860px) 90vw, 356px" alt="Plafond fissuré avant préparation" loading="lazy"></a><div class="blog-body"><span class="blog-tag">Peinture</span><h3>Peinture : pourquoi la préparation compte autant que la peinture</h3><p>Une belle peinture commence par un support bien préparé.</p><a class="more" href="conseils.html#preparation-peinture">Lire l'article &rarr;</a></div></article>
     </div>
     <p class="center" style="margin-top:34px"><a class="btn lien" href="conseils.html">Voir tous nos conseils</a></p>
   </div>
@@ -674,7 +676,7 @@
       <p>Avant chaque chantier, vous recevez un devis écrit et détaillé, et nous convenons ensemble des dates des travaux.</p>
       <p><a class="btn lien" href="#contact" style="margin-top:8px">Nous contacter</a></p>
     </div>
-    <img class="photo" src="photos/yasen.jpg" alt="Yasen, peintre et plaquiste, sur des échasses de plâtrier lors d'un chantier de placo" loading="lazy" style="object-position:center 8%">
+    <img decoding="async" class="photo" src="photos/yasen.jpg" srcset="photos/webp/yasen-640.webp 640w, photos/webp/yasen-1280.webp 1119w" sizes="(max-width: 860px) 90vw, 532px" alt="Yasen, peintre et plaquiste, sur des échasses de plâtrier lors d'un chantier de placo" loading="lazy" style="object-position:center 8%">
   </div>
   <div class="container">
     <div class="about3">
@@ -704,14 +706,14 @@
 </section>
 
 <div class="gallery">
-  <img src="photos/esc2.jpg" alt="Cage d'escalier repeinte avec soubassement bleu" loading="lazy">
-  <img src="photos/g1.jpg" alt="Cuisine rénovée" loading="lazy">
-  <img src="photos/esc3.jpg" alt="Escalier et verrière repeints" loading="lazy">
-  <img src="photos/cam6.jpg" alt="Plafond et murs finis, spots encastrés" loading="lazy">
-  <img src="photos/combles.jpg" alt="Combles rénovés avec poutres apparentes" loading="lazy">
-  <img src="photos/cam2.jpg" alt="Pose de l'ossature d'un faux plafond" loading="lazy">
-  <img src="photos/couloir.jpg" alt="Couloir avec sol en parquet stratifié" loading="lazy">
-  <img src="photos/facade-piscine-apres.jpg" alt="Façade d'une maison à Frouzins après ravalement" loading="lazy">
+  <img decoding="async" src="photos/esc2.jpg" srcset="photos/webp/esc2-640.webp 640w, photos/webp/esc2-1280.webp 1080w" sizes="(max-width: 860px) 50vw, 337px" alt="Cage d'escalier repeinte avec soubassement bleu" loading="lazy">
+  <img decoding="async" src="photos/g1.jpg" srcset="photos/webp/g1-640.webp 640w, photos/webp/g1-1280.webp 1280w" sizes="(max-width: 860px) 50vw, 337px" alt="Cuisine rénovée" loading="lazy">
+  <img decoding="async" src="photos/esc3.jpg" srcset="photos/webp/esc3-640.webp 640w, photos/webp/esc3-1280.webp 1080w" sizes="(max-width: 860px) 50vw, 337px" alt="Escalier et verrière repeints" loading="lazy">
+  <img decoding="async" src="photos/cam6.jpg" srcset="photos/webp/cam6-640.webp 640w, photos/webp/cam6-1280.webp 1086w" sizes="(max-width: 860px) 50vw, 337px" alt="Plafond et murs finis, spots encastrés" loading="lazy">
+  <img decoding="async" src="photos/combles.jpg" srcset="photos/webp/combles-640.webp 640w, photos/webp/combles-1280.webp 720w" sizes="(max-width: 860px) 50vw, 337px" alt="Combles rénovés avec poutres apparentes" loading="lazy">
+  <img decoding="async" src="photos/cam2.jpg" srcset="photos/webp/cam2-640.webp 640w, photos/webp/cam2-1280.webp 1086w" sizes="(max-width: 860px) 50vw, 337px" alt="Pose de l'ossature d'un faux plafond" loading="lazy">
+  <img decoding="async" src="photos/couloir.jpg" srcset="photos/webp/couloir-640.webp 640w, photos/webp/couloir-1280.webp 1000w" sizes="(max-width: 860px) 50vw, 337px" alt="Couloir avec sol en parquet stratifié" loading="lazy">
+  <img decoding="async" src="photos/facade-piscine-apres.jpg" srcset="photos/webp/facade-piscine-apres-640.webp 640w, photos/webp/facade-piscine-apres-1280.webp 1280w" sizes="(max-width: 860px) 50vw, 337px" alt="Façade d'une maison à Frouzins après ravalement" loading="lazy">
 </div>
 
 <section id="contact" class="contact">
@@ -741,7 +743,7 @@
       <input type="hidden" name="_next" value="https://www.yrpeinture31.com/merci.html">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="Page" value="Accueil">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-label="Ne pas remplir ce champ" aria-hidden="true">
       <div class="row">
         <div class="field"><label for="nom">Nom et prénom *</label><input id="nom" name="Nom" required autocomplete="name"></div>
         <div class="field"><label for="tel">Téléphone *</label><input id="tel" name="Téléphone" type="tel" required autocomplete="tel" inputmode="tel" pattern="(?:(?:\+|00)33\s*|0)[1-9](?:[\s.\-]*\d{2}){4}|(?:\+|00)[1-9][\d\s.\-]{7,16}" title="Exemple : 06 12 34 56 78" oninvalid="this.setCustomValidity(this.validity.valueMissing ? 'Veuillez indiquer votre numéro de téléphone.' : 'Veuillez saisir un numéro de téléphone valide, par exemple 06 12 34 56 78.')" oninput="this.setCustomValidity('')"></div>
@@ -824,8 +826,8 @@
     r.addEventListener('input', set); set();
   });
 </script>
-<script src="effects.js?v=15" defer></script>
-<script src="mesure-devis.js?v=4" defer></script>
-<script src="devis-form.js?v=3" defer></script>
+<script src="effects.js?v=16" defer></script>
+<script src="mesure-devis.js?v=5" defer></script>
+<script src="devis-form.js?v=4" defer></script>
 </body>
 </html>
