@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 17/12/2026 – Autorisations de Claude Code (accord de Yasen)
+- Ajout de `.claude/settings.json` : Claude Code peut utiliser Notion, git, GitHub (gh), les tests et vérifier le site sans demander à chaque fois. Aucun mot de passe dans ce fichier.
+
 ## 17/12/2026 – Boutons orange plus foncés (accord de Yasen)
 - Boutons (« Demander un devis », etc.) : orange plus foncé `#C44707` au lieu de `#EE570A`, survol `#A33B05`. Texte blanc plus lisible (contraste 4,9 au lieu de 3,5).
 - Même orange foncé pour les étiquettes du blog, les ronds de la page merci, le bouton des mentions légales et les survols (flèches, réseaux, haut de page).
