@@ -1,5 +1,10 @@
 # Historique des modifications
 
+## 23/12/2026 – Titres et descriptions de deux pages (accord de Yasen)
+- « Peinture extérieure et façades » et « Ratissage et finitions » : nouveau titre Google, nouvelle description et nouveau grand titre, avec les villes et les mots des clients. Textes de partage (Open Graph) identiques.
+- Adresses des pages, menus, prix et photos inchangés. Dates du sitemap mises à jour.
+- Avant (Search Console, 20/09 au 20/12/2026) : façades 16 affichages, position 18,7 ; ratissage 36 affichages, position 10,3 ; aucun clic.
+
 ## 17/12/2026 – Autorisations de Claude Code (accord de Yasen)
 - Ajout de `.claude/settings.json` : Claude Code peut utiliser Notion, git, GitHub (gh), les tests et vérifier le site sans demander à chaque fois. Aucun mot de passe dans ce fichier.
 
