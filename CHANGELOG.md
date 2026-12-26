@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 26/12/2026 – Règle « secours par Composio » (demande de Yasen)
+- `CLAUDE.md` : nouvelle partie « Publications : secours par Composio ». Rien de changé sur le site lui-même.
+
 ## 23/12/2026 – Titres et descriptions de deux pages (accord de Yasen)
 - « Peinture extérieure et façades » et « Ratissage et finitions » : nouveau titre Google, nouvelle description et nouveau grand titre, avec les villes et les mots des clients. Textes de partage (Open Graph) identiques.
 - Adresses des pages, menus, prix et photos inchangés. Dates du sitemap mises à jour.

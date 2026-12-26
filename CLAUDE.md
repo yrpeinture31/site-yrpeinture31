@@ -9,6 +9,15 @@
 - Ne pas changer les URL des pages déjà indexées (sinon prévoir une redirection).
 - Aucun mot de passe, jeton ou clé dans le dépôt (il est public).
 
+## Publications : secours par Composio (règle de Yasen, 26/12/2026)
+- Fiche Google : publiée par Metricool. Facebook et Instagram : par Meta (Meta Business Suite / API Meta).
+- Quand Metricool ou Windsor n'a plus de publications gratuites : publier avec le connecteur **Composio**.
+  Comptes branchés dans Composio : fiche Google, Instagram, Facebook, TikTok, YouTube.
+- Facebook et Instagram : garder Meta. Composio seulement en secours.
+- Avant de publier : vérifier que la publication n'est pas déjà partie ou programmée (Metricool, Meta, Windsor, et la liste des posts dans Composio). **Jamais de doublon.**
+- **Aucune dépense sans l'accord de Yasen.**
+- Détails : page Notion « Instructions pour Claude », partie « Publications : secours par Composio ».
+
 ## Méthode pour toute modification
 1. Branche de travail, jamais directement sur `main`.
 2. Après ajout de photos : `node outils/optimiser-images.mjs`.
