@@ -111,6 +111,10 @@ header{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 2px 14px rg
 @media (max-width:860px){.gal.four{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.gal.four{grid-template-columns:1fr}}
 @media (max-width:480px){.gal{grid-template-columns:1fr}}
+.gal.plus-photos{grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 6px}
+.gal.plus-photos img{border-radius:10px;box-shadow:none}
+.gal.plus-photos figure.lab em{right:6px;bottom:6px;font-size:.65rem;padding:3px 7px;border-radius:5px}
+.pairs{grid-auto-flow:dense}
 
 /* Étapes */
 .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:38px}

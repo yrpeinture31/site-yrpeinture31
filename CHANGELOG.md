@@ -1,5 +1,12 @@
 # Historique des modifications
 
+## 28/12/2026 – Chantiers complétés avec les photos du PC de Yasen (accord de Yasen)
+- 95 nouvelles photos (fichiers `photos/c-…`), recadrées en 1280 × 960, sans données de localisation. Aucun visage de client ni plaque.
+- 24 avant/après existants : bande de photos en plus (avant, pendant, après) sous la description, agrandissables d'un clic. Pages Réalisations et pages de prestations.
+- 11 nouveaux chantiers : pièce verte (Beaumont-sur-Lèze), maison (séjour, escalier), appartement ancien (Toulouse), séjour sous poutres (Cugnaux), grand séjour et WC bleu, terrasse en bois couverte, terrasse de crèche, portail coulissant, porte d'entrée grise, murs abîmés (L'Isle-en-Dodon), cuisine et cellier (Castelginest). Sans ville quand elle n'est pas sûre.
+- Correction : « Mur teinte terre cuite – Toulouse » avait une photo « avant » prise dans une autre maison (mur bleu-vert). Remplacée par la vraie photo de la même pièce ; description corrigée.
+- `site.css` : style `.plus-photos` et grille sans trous (`?v=4`).
+
 ## 28/12/2026 – Ville de chaque chantier (villes données par Yasen)
 - Avant/après : la ville est écrite dans le titre et dans la description des photos (Réalisations, accueil et pages de prestations). Jamais de nom de rue. Un chantier reste sans ville, à la demande de Yasen (« Chambre : mur décoratif »).
 - Correction : la salle de bain de juin 2025 est à Nailloux, pas à Auterive.
