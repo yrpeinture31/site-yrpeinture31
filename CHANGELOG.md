@@ -1,5 +1,9 @@
 # Historique des modifications
 
+## 28/12/2026 – Photos des volets (demande de Yasen)
+- Avant/après « Rénovation de volets en bois » (pages Réalisations et Peinture extérieure) : les photos des volets rouges sont remplacées par deux photos d'un autre chantier de Yasen (volets teinte bois, septembre 2026). Description adaptée.
+- Fichiers `volets-bois-avant` et `volets-bois-apres` ajoutés ; anciens fichiers `p2-f07` gardés dans le dépôt.
+
 ## 28/12/2026 – Titres de 8 pages et de l'accueil (accord de Yasen)
 - 8 pages (salle de bain, sols, placo, rénovation, papier peint, toiture, aménagement, plomberie) : nouveau titre Google, nouvelle description et nouveau grand titre, avec les villes. Textes de partage (Open Graph) inchangés.
 - Accueil : grand titre « Peintre à Frouzins et Toulouse, peinture et rénovation » (avant : « Peinture et rénovation intérieure »).
