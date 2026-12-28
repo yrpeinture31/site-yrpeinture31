@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 28/12/2026 – Deux villes corrigées (réponse de Yasen)
+- Portail en fer : Ségoufielle (avant : Seysses). Volets en bois : Cugnaux (avant : Frouzins). Pages Réalisations et Peinture extérieure.
+
 ## 28/12/2026 – Chantiers complétés avec les photos du PC de Yasen (accord de Yasen)
 - 95 nouvelles photos (fichiers `photos/c-…`), recadrées en 1280 × 960, sans données de localisation. Aucun visage de client ni plaque.
 - 24 avant/après existants : bande de photos en plus (avant, pendant, après) sous la description, agrandissables d'un clic. Pages Réalisations et pages de prestations.
