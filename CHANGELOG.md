@@ -1,5 +1,11 @@
 # Historique des modifications
 
+## 28/12/2026 – Titres de 8 pages et de l'accueil (accord de Yasen)
+- 8 pages (salle de bain, sols, placo, rénovation, papier peint, toiture, aménagement, plomberie) : nouveau titre Google, nouvelle description et nouveau grand titre, avec les villes. Textes de partage (Open Graph) inchangés.
+- Accueil : grand titre « Peintre à Frouzins et Toulouse, peinture et rénovation » (avant : « Peinture et rénovation intérieure »).
+- Adresses des pages, menus, prix et photos inchangés. Dates du sitemap mises à jour.
+- Avant (Search Console, 29/11 au 26/12/2026) : accueil 149 affichages, 10 clics ; salle de bain 23 affichages, position 77,7 ; les 7 autres pages moins de 10 affichages chacune.
+
 ## 26/12/2026 – Règle « secours par Composio » (demande de Yasen)
 - `CLAUDE.md` : nouvelle partie « Publications : secours par Composio ». Rien de changé sur le site lui-même.
 
