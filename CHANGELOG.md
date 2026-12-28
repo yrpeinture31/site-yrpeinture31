@@ -1,5 +1,9 @@
 # Historique des modifications
 
+## 28/12/2026 – Ville de chaque chantier (villes données par Yasen)
+- Avant/après : la ville est écrite dans le titre et dans la description des photos (Réalisations, accueil et pages de prestations). Jamais de nom de rue. Un chantier reste sans ville, à la demande de Yasen (« Chambre : mur décoratif »).
+- Correction : la salle de bain de juin 2025 est à Nailloux, pas à Auterive.
+
 ## 28/12/2026 – Photos des volets (demande de Yasen)
 - Avant/après « Rénovation de volets en bois » (pages Réalisations et Peinture extérieure) : les photos des volets rouges sont remplacées par deux photos d'un autre chantier de Yasen (volets teinte bois, septembre 2026). Description adaptée.
 - Fichiers `volets-bois-avant` et `volets-bois-apres` ajoutés ; anciens fichiers `p2-f07` gardés dans le dépôt.
