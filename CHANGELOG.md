@@ -3,6 +3,7 @@
 ## 28/12/2026 – Premier article séparé : plafond fissuré (accord de Yasen)
 - Nouvelle page `plafond-fissure-avant-peinture.html`, avec quatre avant/après déjà sur le site. Prix repris de la page Conseils.
 - Liens ajoutés depuis Conseils, Ratissage et Plan du site. Page ajoutée au sitemap.
+- Méthode de reprise d'une fissure ajoutée en six étapes (texte de Yasen).
 
 ## 28/12/2026 – Deux villes corrigées (réponse de Yasen)
 - Portail en fer : Ségoufielle (avant : Seysses). Volets en bois : Cugnaux (avant : Frouzins). Pages Réalisations et Peinture extérieure.
