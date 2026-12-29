@@ -1,5 +1,13 @@
 # Historique des modifications
 
+## 29/12/2026 – Descriptions des autres photos, plaques masquées
+- 209 textes cachés de photos réécrits, un par photo, d'après ce qu'on voit. Ville seulement quand elle est sûre.
+- 7 photos : plaques d'immatriculation, numéro de maison et un visage masqués.
+
+## 29/12/2026 – Pages par ville (accord de Yasen)
+- Trois pages, chacune avec ses vrais chantiers : `peintre-cugnaux.html`, `renovation-castelginest.html`, `renovation-appartement-montauban.html`. Liens depuis Réalisations, Qui sommes-nous et Plan du site.
+- Accueil : les conseils mènent maintenant aux articles « prix au m² » et « plafond fissuré ».
+
 ## 29/12/2026 – Première vidéo : Beaumont-sur-Lèze (accord de Yasen, droits de la musique confirmés par lui)
 - Nouvelle page `video-peinture-maison-beaumont-sur-leze.html`, où la vidéo est le contenu principal (condition de Google pour les résultats vidéo). Fiche vidéo et sitemap vidéo ajoutés.
 - La même vidéo est en haut de Réalisations. Elle se charge seulement au clic (`videos/`, 6 Mo).
