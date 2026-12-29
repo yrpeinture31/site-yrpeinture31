@@ -1,5 +1,12 @@
 # Historique des modifications
 
+## 29/12/2026 – Suite des corrections de l'analyse du 28/12
+- Nouvel article `prix-peinture-interieure-m2.html`. Prix inchangés, repris de la page Conseils. La page Conseils garde un résumé et un lien.
+- Salle de bain, Placo, Sols : partie « Vos questions » ajoutée (durée, étapes, prix).
+- Liens « Accueil » : ils mènent à l'adresse principale `/` et non plus à `index.html`.
+- Fiche technique lue par Google : communes de la page « Qui sommes-nous », et une fiche pour chacune des 11 prestations.
+- 33 photos : texte caché propre à chaque photo.
+
 ## 28/12/2026 – Premier article séparé : plafond fissuré (accord de Yasen)
 - Nouvelle page `plafond-fissure-avant-peinture.html`, avec quatre avant/après déjà sur le site. Prix repris de la page Conseils.
 - Liens ajoutés depuis Conseils, Ratissage et Plan du site. Page ajoutée au sitemap.
