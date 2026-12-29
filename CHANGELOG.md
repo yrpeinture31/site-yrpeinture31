@@ -1,5 +1,9 @@
 # Historique des modifications
 
+## 29/12/2026 – Première vidéo : Beaumont-sur-Lèze (accord de Yasen, droits de la musique confirmés par lui)
+- Nouvelle page `video-peinture-maison-beaumont-sur-leze.html`, où la vidéo est le contenu principal (condition de Google pour les résultats vidéo). Fiche vidéo et sitemap vidéo ajoutés.
+- La même vidéo est en haut de Réalisations. Elle se charge seulement au clic (`videos/`, 6 Mo).
+
 ## 29/12/2026 – Suite des corrections de l'analyse du 28/12
 - Nouvel article `prix-peinture-interieure-m2.html`. Prix inchangés, repris de la page Conseils. La page Conseils garde un résumé et un lien.
 - Salle de bain, Placo, Sols : partie « Vos questions » ajoutée (durée, étapes, prix).

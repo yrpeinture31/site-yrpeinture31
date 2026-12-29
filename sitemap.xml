@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://www.yrpeinture31.com/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
   <url><loc>https://www.yrpeinture31.com/renovation-logement.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.yrpeinture31.com/peinture-interieure.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
@@ -18,4 +18,6 @@
   <url><loc>https://www.yrpeinture31.com/plafond-fissure-avant-peinture.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.yrpeinture31.com/prix-peinture-interieure-m2.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.yrpeinture31.com/plan-du-site.html</loc><lastmod>2026-12-29</lastmod><priority>0.3</priority></url>
+  <url><loc>https://www.yrpeinture31.com/video-peinture-maison-beaumont-sur-leze.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority>
+    <video:video><video:thumbnail_loc>https://www.yrpeinture31.com/photos/video-beaumont.jpg</video:thumbnail_loc><video:title>Peinture d'une maison à Beaumont-sur-Lèze : avant / après en vidéo</video:title><video:description>Vidéo de 43 secondes : séjour, escalier et pièces d'une maison repeints à Beaumont-sur-Lèze, au sud de Toulouse. L'avant puis l'après de chaque pièce.</video:description><video:content_loc>https://www.yrpeinture31.com/videos/beaumont-sur-leze-avant-apres.mp4</video:content_loc><video:duration>43</video:duration><video:publication_date>2026-12-29T08:00:00+01:00</video:publication_date></video:video></url>
 </urlset>
