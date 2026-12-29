@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 29/12/2026 – Consignes : vidéos de chantier par Composio
+- `CLAUDE.md` : les vidéos publicitaires de chantier partent sur Facebook et Instagram par Composio. Aucune page du site modifiée.
+
 ## 29/12/2026 – Descriptions des autres photos, plaques masquées
 - 209 textes cachés de photos réécrits, un par photo, d'après ce qu'on voit. Ville seulement quand elle est sûre.
 - 7 photos : plaques d'immatriculation, numéro de maison et un visage masqués.

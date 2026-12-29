@@ -17,6 +17,7 @@
 - Avant de publier : vérifier que la publication n'est pas déjà partie ou programmée (Metricool, Meta, Windsor, et la liste des posts dans Composio). **Jamais de doublon.**
 - **Aucune dépense sans l'accord de Yasen.**
 - Détails : page Notion « Instructions pour Claude », partie « Publications : secours par Composio ».
+- Exception décidée par Yasen le 29/12/2026 : les vidéos publicitaires de chantier partent sur Facebook et Instagram par Composio (pas besoin d'attendre une limite). Les publications photos ne changent pas. Toujours vérifier les doublons.
 
 ## Méthode pour toute modification
 1. Branche de travail, jamais directement sur `main`.
