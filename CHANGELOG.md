@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 30/12/2026 (soir) – Peintures utilisées (demande de Yasen)
+- `peinture-interieure.html` : Plasdox pour les murs, Calista Mat de Guittet pour les plafonds. Orthographe « Plasdox » vérifiée sur plasdox.com.
+
 ## 30/12/2026 (soir) – Page des prix : portes et fenêtres (correction de Yasen)
 - `prix-peinture-interieure-m2.html` : les portes et les fenêtres ne sont pas déduites des surfaces. Trois exemples recalculés (905 €, 1 255 €, 1 390 €, hauteur 2,50 m). Prix au m² inchangés.
 
