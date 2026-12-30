@@ -1,5 +1,9 @@
 # Historique des modifications
 
+## 30/12/2026 – Ratissage en images (demande de Yasen)
+- `ratissage-finitions.html` : nouvelle partie « Le ratissage en images », sous les finitions A, B et C. 10 nouvelles photos (séjour, salon, salle à manger), sans ville car non précisée. Véhicules visibles par les fenêtres floutés.
+- Les deux avant/après de la cuisine de Portet-sur-Garonne sont remontés dans cette partie.
+
 ## 30/12/2026 – Chambre mansardée : bonnes photos finales (demande de Yasen)
 - Photo aux poutres apparentes et sol gris retirée (autre pièce) : pages Peinture intérieure et Réalisations, fichiers supprimés.
 - Rendu final montré des deux côtés de la pièce : murs bleu marine et placard bleu. Sur Peinture intérieure, le placard bleu est dans les petites photos, à la place de la photo retirée.
