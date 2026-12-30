@@ -1,5 +1,9 @@
 # Historique des modifications
 
+## 30/12/2026 – Chambre mansardée : bonnes photos finales (demande de Yasen)
+- Photo aux poutres apparentes et sol gris retirée (autre pièce) : pages Peinture intérieure et Réalisations, fichiers supprimés.
+- Rendu final montré des deux côtés de la pièce : murs bleu marine et placard bleu.
+
 ## 30/12/2026 – Récit d'un vrai chantier sur Peinture intérieure (demande de Yasen)
 - `peinture-interieure.html` : la chambre mansardée de Toulouse passe plus haut, avec un court récit (départ, travail, résultat) et un lien vers l'article « plafond fissuré ». Photos et prix inchangés.
 
