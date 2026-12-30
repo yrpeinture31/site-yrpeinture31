@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 30/12/2026 – Récit d'un vrai chantier sur Peinture intérieure (demande de Yasen)
+- `peinture-interieure.html` : la chambre mansardée de Toulouse passe plus haut, avec un court récit (départ, travail, résultat) et un lien vers l'article « plafond fissuré ». Photos et prix inchangés.
+
 ## 29/12/2026 – Consignes : vidéos de chantier par Composio
 - `CLAUDE.md` : les vidéos publicitaires de chantier partent sur Facebook et Instagram par Composio. Aucune page du site modifiée.
 
