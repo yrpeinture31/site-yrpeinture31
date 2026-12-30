@@ -6,7 +6,7 @@
 
 ## 30/12/2026 (soir) – Sols, placo, salle de bain et extérieur en images (demande de Yasen)
 - Nouvelle partie « en images » sur les pages Revêtements de sol, Placo et Salle de bain, même présentation que le ratissage.
-- Peinture extérieure : maison blanche de Frouzins en grand (17 photos), cinq autres chantiers extérieurs ajoutés. Villes à compléter par Yasen : terrasse couverte, portail coulissant, terrasse en dalles, dalle béton, crèche.
+- Peinture extérieure : maison blanche de Frouzins en grand (17 photos), cinq autres chantiers extérieurs ajoutés. Villes données par Yasen : Gagnac-sur-Garonne (terrasse couverte), Cugnaux (portail coulissant), Plaisance-du-Touch (dalles), Toulouse Saint-Cyprien (dalle béton), Roques (crèche), Toulouse (salle de bain, moisissures).
 - Aucune photo existante retirée. Portrait de famille et voitures floutés.
 
 ## 30/12/2026 – La peinture extérieure en images (demande de Yasen)
