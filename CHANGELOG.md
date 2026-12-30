@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 30/12/2026 (soir) – Questions des clients sur l'accueil (demande de Yasen)
+- `index.html` : nouvelle partie « Vos questions, nos réponses » avant le formulaire de devis. 5 questions et réponses validées par Yasen (prix, devis, meubles, durée, secteur). Prix inchangés.
+
 ## 30/12/2026 (soir) – Maison rosée et marque Plasdox (demande de Yasen)
 - Façade rosée de Frouzins : nouvelle description (sous-couche + deux couches de blanc) sur l'accueil, Réalisations et Peinture extérieure, où elle est affichée en grand.
 - Peintures professionnelles Plasdox citées sur Peinture extérieure, Peinture intérieure et dans les marques de l'accueil.
