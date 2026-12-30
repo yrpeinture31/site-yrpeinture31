@@ -1,5 +1,9 @@
 # Historique des modifications
 
+## 30/12/2026 (soir) – Maison rosée et marque Plasdox (demande de Yasen)
+- Façade rosée de Frouzins : nouvelle description (sous-couche + deux couches de blanc) sur l'accueil, Réalisations et Peinture extérieure, où elle est affichée en grand.
+- Peintures professionnelles Plasdox citées sur Peinture extérieure, Peinture intérieure et dans les marques de l'accueil.
+
 ## 30/12/2026 (soir) – Sols, placo, salle de bain et extérieur en images (demande de Yasen)
 - Nouvelle partie « en images » sur les pages Revêtements de sol, Placo et Salle de bain, même présentation que le ratissage.
 - Peinture extérieure : maison blanche de Frouzins en grand (17 photos), cinq autres chantiers extérieurs ajoutés. Villes à compléter par Yasen : terrasse couverte, portail coulissant, terrasse en dalles, dalle béton, crèche.
