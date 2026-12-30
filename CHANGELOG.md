@@ -3,6 +3,8 @@
 ## 30/12/2026 – Ratissage en images (demande de Yasen)
 - `ratissage-finitions.html` : nouvelle partie « Le ratissage en images », sous les finitions A, B et C. 10 nouvelles photos (séjour, salon, salle à manger), à Pinsaguel (ville donnée par Yasen). Véhicules visibles par les fenêtres floutés.
 - Les deux avant/après de la cuisine de Portet-sur-Garonne sont remontés dans cette partie.
+- Les 3 photos du haut de la page sont remplacées (salon de Pinsaguel).
+- `conseils.html` : photo de « Finitions A, B ou C » remplacée par un mur ratissé et peint (Pinsaguel). Même photo sur la carte de l'accueil.
 
 ## 30/12/2026 – Chambre mansardée : bonnes photos finales (demande de Yasen)
 - Photo aux poutres apparentes et sol gris retirée (autre pièce) : pages Peinture intérieure et Réalisations, fichiers supprimés.
