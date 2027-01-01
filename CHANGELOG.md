@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 01/01/2027 – Vidéo du chantier de Toulouse (demande de Yasen)
+- `realisations.html` : vidéo avant / après « Toulouse » sous celle de Beaumont-sur-Lèze, avec la mention « animée par IA ».
+
 ## 30/12/2026 (soir) – Peintures utilisées (demande de Yasen)
 - `peinture-interieure.html` : Plasdox pour les murs, Calista Mat de Guittet pour les plafonds. Orthographe « Plasdox » vérifiée sur plasdox.com.
 
