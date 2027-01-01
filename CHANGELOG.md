@@ -1,5 +1,8 @@
 # Historique des modifications
 
+## 01/01/2027 – Page « rénovation maison à Toulouse » (demande de Yasen)
+- `video-renovation-maison-toulouse.html` : vidéo, description détaillée, 10 photos réelles avant / après ; sitemap vidéo et liens.
+
 ## 01/01/2027 – Vidéo du chantier de Toulouse (demande de Yasen)
 - `realisations.html` : vidéo avant / après « Toulouse » sous celle de Beaumont-sur-Lèze, avec la mention « animée par IA ».
 
